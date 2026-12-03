@@ -438,11 +438,56 @@
       "ajouteLe": "2026-11-23T06:45:35",
       "auto": true,
       "date": "2027-01-15"
+    },
+    {
+      "id": "pokebox-evoli",
+      "nom": "Pokébox Évoli",
+      "type": "Pokébox",
+      "prix": "26,99 €",
+      "statut": "estime",
+      "surveiller": true,
+      "recherche": "pokebox evoli",
+      "motif": "^(?=.*\\bpokebox)(?=.*\\bevoli)",
+      "source": "https://www.pokekalos.fr/tcgevents",
+      "note": "À venir",
+      "ajouteLe": "2026-12-03T08:06:02",
+      "auto": true,
+      "date": "2027-01-30"
+    },
+    {
+      "id": "pokebox-pikachu",
+      "nom": "Pokébox Pikachu",
+      "type": "Pokébox",
+      "prix": "26,99 €",
+      "statut": "estime",
+      "surveiller": true,
+      "recherche": "pokebox pikachu",
+      "motif": "^(?=.*\\bpokebox)(?=.*\\bpikachu)",
+      "source": "https://www.pokekalos.fr/tcgevents",
+      "note": "À venir",
+      "ajouteLe": "2026-12-03T08:06:02",
+      "auto": true,
+      "date": "2027-01-30"
+    },
+    {
+      "id": "pokebox-mega-rayquaza",
+      "nom": "Pokébox Méga-Rayquaza",
+      "type": "Pokébox",
+      "prix": "26,99 €",
+      "statut": "estime",
+      "surveiller": true,
+      "recherche": "pokebox rayquaza",
+      "motif": "^(?=.*\\bpokebox)(?=.*\\brayquaza)",
+      "source": "https://www.pokekalos.fr/tcgevents",
+      "note": "À venir",
+      "ajouteLe": "2026-12-03T08:06:02",
+      "auto": true,
+      "date": "2027-01-30"
     }
   ],
-  "maj": "2026-11-23T06:45:35",
+  "maj": "2026-12-03T08:06:02",
   "majAuto": {
-    "date": "2026-11-23T06:45:35",
+    "date": "2026-12-03T08:06:02",
     "sources": [
       "Pokekalos",
       "Le Booster"
