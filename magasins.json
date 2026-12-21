@@ -1,5 +1,5 @@
 {
-  "genere": "2026-12-14T04:58:11",
+  "genere": "2026-12-21T10:31:12",
   "source": "OpenStreetMap (ODbL)",
   "zones": [
     {
@@ -260,6 +260,18 @@
           "telephone": "+33 3 87 09 61 31"
         },
         {
+          "nom": "Super U",
+          "categorie": "hyper",
+          "distanceKm": 21.9,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.01984,
+          "lon": 6.3799,
+          "site": "https://www.magasins-u.com/magasin/superu-lemud.m65278",
+          "horaires": "Mo-Sa 08:30-20:00",
+          "telephone": ""
+        },
+        {
           "nom": "alexnumis",
           "categorie": "jouets",
           "distanceKm": 23.6,
@@ -293,18 +305,6 @@
           "lon": 6.74084,
           "site": "",
           "horaires": "",
-          "telephone": ""
-        },
-        {
-          "nom": "Der Saarspezialist",
-          "categorie": "jeux",
-          "distanceKm": 28.8,
-          "ville": "",
-          "adresse": "",
-          "lat": 49.23676,
-          "lon": 6.99349,
-          "site": "https://www.dersaarspezialist.de/",
-          "horaires": "Mo-Fr 11:00-18:00; Sa-Su,PH closed",
           "telephone": ""
         },
         {
@@ -344,6 +344,18 @@
           "telephone": ""
         },
         {
+          "nom": "Der Saarspezialist",
+          "categorie": "jeux",
+          "distanceKm": 28.8,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.23676,
+          "lon": 6.99349,
+          "site": "https://www.dersaarspezialist.de/",
+          "horaires": "Mo-Fr 11:00-18:00; Sa-Su,PH closed",
+          "telephone": ""
+        },
+        {
           "nom": "Super U",
           "categorie": "hyper",
           "distanceKm": 29.0,
@@ -368,6 +380,42 @@
           "telephone": "+33 3 87 27 65 00"
         },
         {
+          "nom": "Micromania",
+          "categorie": "culture",
+          "distanceKm": 30.1,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.10582,
+          "lon": 6.22794,
+          "site": "https://www.micromania.fr/magasin?storeid=MX",
+          "horaires": "Mo-Sa 10:00-19:00",
+          "telephone": "+33 3 87 35 80 89"
+        },
+        {
+          "nom": "Carrefour",
+          "categorie": "hyper",
+          "distanceKm": 30.2,
+          "ville": "",
+          "adresse": "10-12",
+          "lat": 49.10571,
+          "lon": 6.22723,
+          "site": "https://www.carrefour.fr/magasin/metz-technopole",
+          "horaires": "Mo-Sa 08:30-21:00",
+          "telephone": "+33 3 87 76 91 55"
+        },
+        {
+          "nom": "Carrefour Gros Volumes",
+          "categorie": "hyper",
+          "distanceKm": 30.3,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.1062,
+          "lon": 6.22618,
+          "site": "",
+          "horaires": "",
+          "telephone": ""
+        },
+        {
           "nom": "E.Leclerc",
           "categorie": "hyper",
           "distanceKm": 31.1,
@@ -377,19 +425,7 @@
           "lon": 7.06884,
           "site": "https://www.e.leclerc/mag/e-leclerc-sarreguemines",
           "horaires": "Mo-Sa 08:00-19:00",
-          "telephone": ""
-        },
-        {
-          "nom": "Intermarché des Faïenceries",
-          "categorie": "hyper",
-          "distanceKm": 31.4,
-          "ville": "Sarreguemines",
-          "adresse": "Rue Raymond Poincaré",
-          "lat": 49.10383,
-          "lon": 7.07234,
-          "site": "https://www.intermarche.com/magasins/02232/sarreguemines-57200/infos-pratiques",
-          "horaires": "Mo-Sa 08:00-20:00",
-          "telephone": "+33 3 87 95 71 09"
+          "telephone": "+33 3 87 29 10 73"
         },
         {
           "nom": "Intermarché",
@@ -404,6 +440,18 @@
           "telephone": "+33 3 87 05 19 88"
         },
         {
+          "nom": "Intermarché des Faïenceries",
+          "categorie": "hyper",
+          "distanceKm": 31.4,
+          "ville": "Sarreguemines",
+          "adresse": "Rue Raymond Poincaré",
+          "lat": 49.10383,
+          "lon": 7.07234,
+          "site": "https://www.intermarche.com/magasins/02232/sarreguemines-57200/infos-pratiques",
+          "horaires": "Mo-Sa 08:00-20:00",
+          "telephone": "+33 3 87 95 71 09"
+        },
+        {
           "nom": "Super U",
           "categorie": "hyper",
           "distanceKm": 31.5,
@@ -414,6 +462,42 @@
           "site": "https://www.magasins-u.com/magasin/superu-sarralbe",
           "horaires": "Mo-Th 08:00-19:30; Fr 08:00-20:00; Sa 08:00-19:30",
           "telephone": ""
+        },
+        {
+          "nom": "Intermarché Super",
+          "categorie": "hyper",
+          "distanceKm": 31.6,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.10831,
+          "lon": 6.20718,
+          "site": "https://www.intermarche.com/magasins/12746/metz-57070/infos-pratiques",
+          "horaires": "Mo-Sa 08:00-20:00",
+          "telephone": "+33 3 87 50 80 80"
+        },
+        {
+          "nom": "Super U",
+          "categorie": "hyper",
+          "distanceKm": 31.6,
+          "ville": "",
+          "adresse": "11",
+          "lat": 49.13227,
+          "lon": 6.20822,
+          "site": "",
+          "horaires": "",
+          "telephone": ""
+        },
+        {
+          "nom": "Super U",
+          "categorie": "hyper",
+          "distanceKm": 32.4,
+          "ville": "",
+          "adresse": "Rue François Simon",
+          "lat": 49.12625,
+          "lon": 6.19682,
+          "site": "https://www.magasins-u.com/magasin/superu-saintjulienlesmetz.m65103",
+          "horaires": "Mo-Sa 08:00-19:30",
+          "telephone": "+33 3 87 76 23 02"
         },
         {
           "nom": "JouéClub",
@@ -440,6 +524,78 @@
           "telephone": "+33 3 87 28 39 00"
         },
         {
+          "nom": "Carrefour Market",
+          "categorie": "hyper",
+          "distanceKm": 33.3,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.21925,
+          "lon": 6.21186,
+          "site": "https://www.carrefour.fr/magasin/market-ennery",
+          "horaires": "Mo-Sa 08:30-19:30",
+          "telephone": "+33 3 87 72 36 83"
+        },
+        {
+          "nom": "Intermarché Super",
+          "categorie": "hyper",
+          "distanceKm": 33.5,
+          "ville": "",
+          "adresse": "56",
+          "lat": 49.07385,
+          "lon": 6.18564,
+          "site": "https://www.intermarche.com/magasins/02445/metz-57000/infos-pratiques",
+          "horaires": "Mo-Sa 08:30-19:30",
+          "telephone": "+33 3 87 56 13 05"
+        },
+        {
+          "nom": "Lego",
+          "categorie": "jouets",
+          "distanceKm": 33.5,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.10678,
+          "lon": 6.18225,
+          "site": "https://www.lego.com/stores/store/metz",
+          "horaires": "Mo-Sa 10:00-20:00; Su off",
+          "telephone": "+33 1 89 54 71 16"
+        },
+        {
+          "nom": "Micromania",
+          "categorie": "culture",
+          "distanceKm": 33.5,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.10637,
+          "lon": 6.18239,
+          "site": "https://www.micromania.fr/magasin?storeid=HM",
+          "horaires": "Mo-Sa 10:00-20:00",
+          "telephone": "+33 3 87 74 70 01"
+        },
+        {
+          "nom": "E.Leclerc",
+          "categorie": "hyper",
+          "distanceKm": 33.5,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.10548,
+          "lon": 6.18243,
+          "site": "https://www.e.leclerc/mag/e-leclerc-metz-muse-quartier-amphitheatre",
+          "horaires": "Mo-Sa 09:00-20:00",
+          "telephone": "+33 3 10 45 49 40"
+        },
+        {
+          "nom": "Playin Metz",
+          "categorie": "jeux",
+          "distanceKm": 33.5,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.10727,
+          "lon": 6.18135,
+          "site": "https://www.play-in.com/fr/magasin/10/metz",
+          "horaires": "Mo-Sa 10:00-20:00",
+          "telephone": "+33 7 49 65 43 70"
+        },
+        {
           "nom": "Intermarché",
           "categorie": "hyper",
           "distanceKm": 33.6,
@@ -449,6 +605,30 @@
           "lon": 6.72149,
           "site": "https://www.intermarche.com/magasins/05352/dieuze-57260/infos-pratiques",
           "horaires": "Mo-Sa 08:30-19:30",
+          "telephone": ""
+        },
+        {
+          "nom": "Ludotrotter",
+          "categorie": "jeux",
+          "distanceKm": 33.6,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.11535,
+          "lon": 6.1799,
+          "site": "https://ludotrotter.fr",
+          "horaires": "",
+          "telephone": ""
+        },
+        {
+          "nom": "Teddy",
+          "categorie": "jouets",
+          "distanceKm": 33.7,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.11675,
+          "lon": 6.1785,
+          "site": "https://tcommeteddy.fr/",
+          "horaires": "",
           "telephone": ""
         },
         {
@@ -464,6 +644,150 @@
           "telephone": ""
         },
         {
+          "nom": "King Jouet",
+          "categorie": "jouets",
+          "distanceKm": 33.8,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.11617,
+          "lon": 6.17697,
+          "site": "https://www.king-jouet.com/magasins/57-Moselle/magasin-METZ-2011.htm",
+          "horaires": "Mo-Sa 10:00-19:00",
+          "telephone": "+33 3 87 75 79 83"
+        },
+        {
+          "nom": "Warhammer",
+          "categorie": "jeux",
+          "distanceKm": 33.8,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.11849,
+          "lon": 6.17765,
+          "site": "https://www.warhammer.com/fr-FR/home",
+          "horaires": "Mo,Th 13:30-18:30; Tu-We,Fr 10:00-12:30,13:30-19:00; Sa 10:00-19:00",
+          "telephone": "+33 3 87 74 66 20"
+        },
+        {
+          "nom": "Kid's en Scène",
+          "categorie": "jouets",
+          "distanceKm": 34.1,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.11652,
+          "lon": 6.17334,
+          "site": "",
+          "horaires": "Tu-Sa 10:00-12:30,14:00-19:00",
+          "telephone": ""
+        },
+        {
+          "nom": "La Caverne du Gobelin",
+          "categorie": "jeux",
+          "distanceKm": 34.1,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.11786,
+          "lon": 6.17351,
+          "site": "https://cavernedugobelin.com",
+          "horaires": "Mo 14:00-18:00; Tu, Th-Sa 10:00-19:00; We 11:00-19:00",
+          "telephone": "+33 3 87 18 42 08"
+        },
+        {
+          "nom": "Gundokai",
+          "categorie": "jouets",
+          "distanceKm": 34.2,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.10807,
+          "lon": 6.17149,
+          "site": "",
+          "horaires": "Mo-Sa 09:00-19:00",
+          "telephone": "+33 9 81 94 38 54"
+        },
+        {
+          "nom": "Stargame",
+          "categorie": "culture",
+          "distanceKm": 34.2,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.11904,
+          "lon": 6.17215,
+          "site": "",
+          "horaires": "Mo,Su off; Tu-Sa 10:00-12:00,14:00-19:00",
+          "telephone": "+33 3 87 17 07 05"
+        },
+        {
+          "nom": "E.Leclerc",
+          "categorie": "hyper",
+          "distanceKm": 34.2,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.14932,
+          "lon": 6.174,
+          "site": "https://www.e.leclerc/mag/e-leclerc-woippy",
+          "horaires": "Mo-Fr 08:30-20:30; Sa 08:30-20:00",
+          "telephone": "+33 3 54 17 09 50"
+        },
+        {
+          "nom": "Agence Chris' Numismatique",
+          "categorie": "jeux",
+          "distanceKm": 34.6,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.10849,
+          "lon": 6.16642,
+          "site": "",
+          "horaires": "",
+          "telephone": ""
+        },
+        {
+          "nom": "Auchan Supermarché",
+          "categorie": "hyper",
+          "distanceKm": 34.8,
+          "ville": "",
+          "adresse": "23",
+          "lat": 49.10343,
+          "lon": 6.16388,
+          "site": "https://www.auchan.fr/magasins/supermarche/auchan-supermarche-metz-xxeme-corps/s-1217",
+          "horaires": "Mo-Fr 08:30-20:30; Sa 08:00-20:00",
+          "telephone": "+33 3 87 66 68 13"
+        },
+        {
+          "nom": "Auchan Supermarché",
+          "categorie": "hyper",
+          "distanceKm": 35.0,
+          "ville": "",
+          "adresse": "66",
+          "lat": 49.13365,
+          "lon": 6.16128,
+          "site": "https://www.auchan.fr/magasins/supermarche/auchan-supermarche-metz-patrotte/s-1042",
+          "horaires": "Mo-Sa 08:00-20:00",
+          "telephone": "+33 3 87 32 53 10"
+        },
+        {
+          "nom": "Super U",
+          "categorie": "hyper",
+          "distanceKm": 35.4,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.08855,
+          "lon": 6.15717,
+          "site": "https://www.magasins-u.com/magasin/superu-montignylesmetz",
+          "horaires": "Mo-Sa 08:30-20:00",
+          "telephone": ""
+        },
+        {
+          "nom": "Centre Commercial E.Leclerc",
+          "categorie": "hyper",
+          "distanceKm": 36.0,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.2151,
+          "lon": 6.16972,
+          "site": "https://www.e.leclerc/mag/e-leclerc-maizieres",
+          "horaires": "Mo-Fr 08:00-20:30; Sa 08:00-20:00",
+          "telephone": "+33 387805333"
+        },
+        {
           "nom": "Spielwiese",
           "categorie": "jouets",
           "distanceKm": 36.3,
@@ -474,6 +798,78 @@
           "site": "",
           "horaires": "",
           "telephone": ""
+        },
+        {
+          "nom": "Super U",
+          "categorie": "hyper",
+          "distanceKm": 36.8,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.24097,
+          "lon": 6.17241,
+          "site": "https://www.magasins-u.com/magasin/superu-talange",
+          "horaires": "Mo-Sa 08:30-20:00",
+          "telephone": ""
+        },
+        {
+          "nom": "Concept Jouet & Puériculture - E.Leclerc Marly",
+          "categorie": "hyper",
+          "distanceKm": 36.9,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.06736,
+          "lon": 6.14021,
+          "site": "",
+          "horaires": "",
+          "telephone": ""
+        },
+        {
+          "nom": "Micromania",
+          "categorie": "culture",
+          "distanceKm": 37.0,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.19461,
+          "lon": 6.14681,
+          "site": "https://www.micromania.fr/magasin?storeid=MZ",
+          "horaires": "Mo-Sa 09:30-20:00",
+          "telephone": ""
+        },
+        {
+          "nom": "Auchan",
+          "categorie": "hyper",
+          "distanceKm": 37.0,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.19462,
+          "lon": 6.14653,
+          "site": "https://www.auchan.fr/magasins/hypermarche/auchan-hypermarche-metz-semecourt/s-56",
+          "horaires": "Mo-Sa 08:00-21:00",
+          "telephone": ""
+        },
+        {
+          "nom": "La Grande Récré",
+          "categorie": "jouets",
+          "distanceKm": 37.1,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.18787,
+          "lon": 6.14348,
+          "site": "https://www.lagranderecre.fr/magasins/metz-semecourt.html",
+          "horaires": "Mo-Sa 09:00-19:00; Su 10:00-19:00",
+          "telephone": "+33 3 87 60 34 84"
+        },
+        {
+          "nom": "E. Leclerc Express",
+          "categorie": "hyper",
+          "distanceKm": 37.1,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.21218,
+          "lon": 6.15207,
+          "site": "https://www.e.leclerc/mag/e-leclerc-express-maizieres-les-metz",
+          "horaires": "Mo-Sa 08:30-19:30",
+          "telephone": "+33 3 87 54 78 13"
         },
         {
           "nom": "Intermarché",
@@ -488,6 +884,90 @@
           "telephone": "+33 3 82 59 01 17"
         },
         {
+          "nom": "Carrefour",
+          "categorie": "hyper",
+          "distanceKm": 37.5,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.25971,
+          "lon": 6.17429,
+          "site": "https://www.carrefour.fr/magasin/mondelange",
+          "horaires": "Mo-Sa 08:00-20:30",
+          "telephone": "+33 3 87 71 91 52"
+        },
+        {
+          "nom": "Carrefour Market",
+          "categorie": "hyper",
+          "distanceKm": 38.1,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.10741,
+          "lon": 6.11899,
+          "site": "https://www.carrefour.fr/magasin/market-scy-chazelles",
+          "horaires": "Mo-Sa 08:30-19:45",
+          "telephone": "+33 3 87 60 41 62"
+        },
+        {
+          "nom": "Smyths",
+          "categorie": "jouets",
+          "distanceKm": 38.6,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.07866,
+          "lon": 6.11428,
+          "site": "https://www.smythstoys.com/fr/fr-fr/storefinder/storedetails/Metz",
+          "horaires": "Mo-We 09:30-19:00; Th-Sa 09:30-19:30",
+          "telephone": ""
+        },
+        {
+          "nom": "La Caverne du Gobelin",
+          "categorie": "jeux",
+          "distanceKm": 38.8,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.08097,
+          "lon": 6.11092,
+          "site": "https://cavernedugobelin.fr/accueil",
+          "horaires": "",
+          "telephone": ""
+        },
+        {
+          "nom": "Spielwiese",
+          "categorie": "jouets",
+          "distanceKm": 38.8,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.27808,
+          "lon": 7.11531,
+          "site": "https://www.spielwiese.saarland/spielwiese-michael-schaefer-ek-merzig/",
+          "horaires": "",
+          "telephone": ""
+        },
+        {
+          "nom": "Carrefour",
+          "categorie": "hyper",
+          "distanceKm": 38.8,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.08543,
+          "lon": 6.11042,
+          "site": "https://www.carrefour.fr/magasin/moulins-les-metz",
+          "horaires": "Mo-Fr 08:30-20:30; Sa 08:00-20:30; PH off",
+          "telephone": "+33 3 87 69 80 00"
+        },
+        {
+          "nom": "Micromania",
+          "categorie": "culture",
+          "distanceKm": 38.9,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.08512,
+          "lon": 6.11006,
+          "site": "https://www.micromania.fr/magasin?storeid=KZ",
+          "horaires": "Mo-Sa 09:30-19:30",
+          "telephone": "+33 3 87 15 27 50"
+        },
+        {
           "nom": "Centre commercial E. Leclerc",
           "categorie": "hyper",
           "distanceKm": 39.1,
@@ -498,6 +978,66 @@
           "site": "https://www.e.leclerc/mag/e-leclerc-sarre-union",
           "horaires": "Mo-Sa 08:00-20:00",
           "telephone": ""
+        },
+        {
+          "nom": "Cultura",
+          "categorie": "culture",
+          "distanceKm": 39.4,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.08314,
+          "lon": 6.10308,
+          "site": "https://www.cultura.com/les-magasins/cultura-metz.html",
+          "horaires": "Mo-Fr 09:00-19:30; Sa 09:00-20:00",
+          "telephone": "+33 7 56 79 89 45"
+        },
+        {
+          "nom": "La Grande Récré",
+          "categorie": "jouets",
+          "distanceKm": 39.5,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.0827,
+          "lon": 6.10229,
+          "site": "https://www.lagranderecre.fr/magasins/moulins-les-metz.html",
+          "horaires": "Mo-Fr 10:00-19:30; Sa 10:00-20:00",
+          "telephone": "+33 3 87 62 95 78"
+        },
+        {
+          "nom": "E. Leclerc",
+          "categorie": "hyper",
+          "distanceKm": 40.5,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.25838,
+          "lon": 6.12865,
+          "site": "",
+          "horaires": "",
+          "telephone": ""
+        },
+        {
+          "nom": "E.Leclerc Express",
+          "categorie": "hyper",
+          "distanceKm": 41.8,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.24575,
+          "lon": 6.10194,
+          "site": "https://www.e.leclerc/mag/e-leclerc-express-rombas",
+          "horaires": "Mo-Sa 08:30-19:30",
+          "telephone": ""
+        },
+        {
+          "nom": "Carrefour Market",
+          "categorie": "hyper",
+          "distanceKm": 41.9,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.36671,
+          "lon": 6.20987,
+          "site": "https://www.carrefour.fr/magasin/market-yutz",
+          "horaires": "Mo-Sa 08:00-19:30",
+          "telephone": "+33 3 82 82 42 30"
         },
         {
           "nom": "Intermarché",
@@ -514,18 +1054,6 @@
         {
           "nom": "Carrefour Market",
           "categorie": "hyper",
-          "distanceKm": 41.9,
-          "ville": "",
-          "adresse": "",
-          "lat": 49.36671,
-          "lon": 6.20987,
-          "site": "https://www.carrefour.fr/magasin/market-yutz",
-          "horaires": "Mo-Sa 08:00-19:30",
-          "telephone": "+33 3 82 82 42 30"
-        },
-        {
-          "nom": "Carrefour Market",
-          "categorie": "hyper",
           "distanceKm": 42.6,
           "ville": "",
           "adresse": "",
@@ -534,6 +1062,18 @@
           "site": "https://www.carrefour.fr/magasin/market-rettel-sierck",
           "horaires": "Mo-Sa 08:00-20:00; PH off",
           "telephone": "+33 3 82 83 70 67"
+        },
+        {
+          "nom": "Super U",
+          "categorie": "hyper",
+          "distanceKm": 43.3,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.25804,
+          "lon": 6.08651,
+          "site": "https://www.magasins-u.com/magasin/superu-clouange.m65072",
+          "horaires": "Mo-Sa 08:00-20:00",
+          "telephone": ""
         },
         {
           "nom": "E.Leclerc",
@@ -548,18 +1088,6 @@
           "telephone": "+33 3 82 82 20 50"
         },
         {
-          "nom": "Carrefour Market",
-          "categorie": "hyper",
-          "distanceKm": 43.8,
-          "ville": "",
-          "adresse": "",
-          "lat": 49.35697,
-          "lon": 6.16375,
-          "site": "https://www.carrefour.fr/magasin/market-thionville",
-          "horaires": "Mo-Sa 08:30-20:00",
-          "telephone": "+33 3 82 88 74 60"
-        },
-        {
           "nom": "L'antre Temps",
           "categorie": "jeux",
           "distanceKm": 43.8,
@@ -570,6 +1098,18 @@
           "site": "",
           "horaires": "Mo-Sa 10:00-19:00",
           "telephone": ""
+        },
+        {
+          "nom": "Carrefour Market",
+          "categorie": "hyper",
+          "distanceKm": 43.8,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.35697,
+          "lon": 6.16375,
+          "site": "https://www.carrefour.fr/magasin/market-thionville",
+          "horaires": "Mo-Sa 08:30-20:00",
+          "telephone": "+33 3 82 88 74 60"
         },
         {
           "nom": "Auchan Supermarché",
@@ -608,6 +1148,18 @@
           "telephone": "+33 3 88 00 48 48"
         },
         {
+          "nom": "Micromania",
+          "categorie": "culture",
+          "distanceKm": 45.0,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.35541,
+          "lon": 6.14155,
+          "site": "https://www.micromania.fr/magasin?storeid=TH",
+          "horaires": "Mo-Sa 09:00-20:00",
+          "telephone": "+33 3 82 83 98 78"
+        },
+        {
           "nom": "Carrefour Market",
           "categorie": "hyper",
           "distanceKm": 45.0,
@@ -630,18 +1182,6 @@
           "site": "https://www.carrefour.fr/magasin/thionville",
           "horaires": "Mo-Sa 08:30-20:30",
           "telephone": "+33382887460"
-        },
-        {
-          "nom": "Micromania",
-          "categorie": "culture",
-          "distanceKm": 45.0,
-          "ville": "",
-          "adresse": "",
-          "lat": 49.35541,
-          "lon": 6.14155,
-          "site": "https://www.micromania.fr/magasin?storeid=TH",
-          "horaires": "Mo-Sa 09:00-20:00",
-          "telephone": "+33 3 82 83 98 78"
         },
         {
           "nom": "JouéClub",
@@ -680,18 +1220,6 @@
           "telephone": ""
         },
         {
-          "nom": "Cultura",
-          "categorie": "culture",
-          "distanceKm": 45.9,
-          "ville": "",
-          "adresse": "",
-          "lat": 49.35658,
-          "lon": 6.12683,
-          "site": "https://www.king-jouet.com/magasins/57-Moselle/magasin-TERVILLE--ex-Maxi-Toys--1101.htm",
-          "horaires": "Mo-Sa 09:00-20:00",
-          "telephone": "+33 9 39 03 03 65"
-        },
-        {
           "nom": "E.Leclerc",
           "categorie": "hyper",
           "distanceKm": 45.9,
@@ -702,6 +1230,18 @@
           "site": "https://www.e.leclerc/mag/e-leclerc-thionville",
           "horaires": "Mo-Sa 08:30-20:30",
           "telephone": "+33 3 82 59 00 00"
+        },
+        {
+          "nom": "Cultura",
+          "categorie": "culture",
+          "distanceKm": 45.9,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.35658,
+          "lon": 6.12683,
+          "site": "https://www.king-jouet.com/magasins/57-Moselle/magasin-TERVILLE--ex-Maxi-Toys--1101.htm",
+          "horaires": "Mo-Sa 09:00-20:00",
+          "telephone": "+33 9 39 03 03 65"
         },
         {
           "nom": "King Jouet",
@@ -774,6 +1314,42 @@
           "site": "https://www.intermarche.com/magasins/02117/pont-%C3%A0-mousson-54700/infos-pratiques",
           "horaires": "Mo-Sa 08:00-19:30; Su 08:00-12:30",
           "telephone": "+33 3 83824888"
+        },
+        {
+          "nom": "King Jouet",
+          "categorie": "jouets",
+          "distanceKm": 47.8,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.19762,
+          "lon": 5.99664,
+          "site": "",
+          "horaires": "",
+          "telephone": ""
+        },
+        {
+          "nom": "Intermarché",
+          "categorie": "hyper",
+          "distanceKm": 48.0,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.22437,
+          "lon": 6.0018,
+          "site": "https://www.intermarche.com/magasins/04586/homecourt-54310/infos-pratiques",
+          "horaires": "Mo-Sa 08:30-19:30, Su 09:00-12:30",
+          "telephone": "+33 3 82 22 68 50"
+        },
+        {
+          "nom": "Carrefour",
+          "categorie": "hyper",
+          "distanceKm": 48.1,
+          "ville": "",
+          "adresse": "",
+          "lat": 49.19679,
+          "lon": 5.9921,
+          "site": "https://www.carrefour.fr/magasin/ste-marie-aux-chenes",
+          "horaires": "Mo-Sa 08:30-20:00",
+          "telephone": "+33 3 87 61 99 99"
         },
         {
           "nom": "Intermarché Super",
@@ -901,7 +1477,7 @@
           "adresse": "",
           "lat": 45.71649,
           "lon": 5.07811,
-          "site": "https://www.fnac.com/Aeroport-Lyon-St-Exupery-T1/Fnac-Aeroport-Lyon-St-Exupery-T1/cl296/w-4",
+          "site": "",
           "horaires": "Mo-Su 09:15-19:00",
           "telephone": ""
         },
@@ -938,7 +1514,7 @@
           "lat": 45.64226,
           "lon": 5.13186,
           "site": "https://www.magasins-u.com/magasin/superu-laverpilliere.m68541",
-          "horaires": "Mo-Sa 08:30-20:00; Su 09:00-12:30",
+          "horaires": "",
           "telephone": ""
         },
         {
@@ -954,18 +1530,6 @@
           "telephone": "+33 4 48 04 19 60"
         },
         {
-          "nom": "Carrefour",
-          "categorie": "hyper",
-          "distanceKm": 6.7,
-          "ville": "",
-          "adresse": "",
-          "lat": 45.6354,
-          "lon": 5.10888,
-          "site": "",
-          "horaires": "",
-          "telephone": ""
-        },
-        {
           "nom": "Carrefour Market",
           "categorie": "hyper",
           "distanceKm": 6.7,
@@ -978,6 +1542,18 @@
           "telephone": "+33 4 74 94 50 58"
         },
         {
+          "nom": "Carrefour",
+          "categorie": "hyper",
+          "distanceKm": 6.7,
+          "ville": "",
+          "adresse": "",
+          "lat": 45.6354,
+          "lon": 5.10888,
+          "site": "",
+          "horaires": "",
+          "telephone": ""
+        },
+        {
           "nom": "Centre Commercial E.Leclerc",
           "categorie": "hyper",
           "distanceKm": 7.0,
@@ -985,8 +1561,8 @@
           "adresse": "",
           "lat": 45.74626,
           "lon": 5.18,
-          "site": "https://www.e.leclerc/mag/e-leclerc-tignieu",
-          "horaires": "Mo-Sa 08:30-20:00; Su 09:00-12:30",
+          "site": "",
+          "horaires": "Mo-Sa 08:30-20:00; Su 09:00-12:00",
           "telephone": ""
         },
         {
@@ -1033,8 +1609,8 @@
           "adresse": "",
           "lat": 45.63894,
           "lon": 5.04339,
-          "site": "https://www.intermarche.com/magasins/10143/heyrieux-38540/infos-pratiques",
-          "horaires": "Mo-Sa 08:30-19:30; Su 08:30-12:00",
+          "site": "",
+          "horaires": "",
           "telephone": ""
         },
         {
@@ -1046,7 +1622,7 @@
           "lat": 45.72282,
           "lon": 5.23922,
           "site": "https://traiteur.carrefour.fr/",
-          "horaires": "Mo-Sa 08:30-20:00; Su 08:30-12:30",
+          "horaires": "Mo-Sa 08:30-20:00",
           "telephone": "+33 4 74 90 88 99"
         },
         {
@@ -1070,7 +1646,7 @@
           "lat": 45.61234,
           "lon": 5.15477,
           "site": "https://www.auchan.fr/magasins/supermarche/auchan-supermarche-villefontaine/s-248",
-          "horaires": "Mo-Sa 08:30-20:30; Su 09:00-12:30",
+          "horaires": "Mo-Sa 08:30-20:30; Su 08:30-12:30",
           "telephone": ""
         },
         {
@@ -1106,20 +1682,20 @@
           "lat": 45.79214,
           "lon": 5.1322,
           "site": "https://www.intermarche.com/magasins/06272/villette-d'anthon-38280/infos-pratiques",
-          "horaires": "Mo-Sa 08:30-19:30; Su 09:00-12:30; PH 08:30-12:30",
+          "horaires": "Mo-Sa 08:30-19:30; PH,Su 08:30-12:30",
           "telephone": "+33 4 72 45 03 70"
         },
         {
-          "nom": "Le Temps des Retrouvailles",
+          "nom": "Au Temps des Retrouvailles",
           "categorie": "jouets",
           "distanceKm": 11.2,
           "ville": "",
           "adresse": "",
           "lat": 45.59608,
           "lon": 5.09361,
-          "site": "https://le-temps-des-retrouvailles.fr",
+          "site": "",
           "horaires": "",
-          "telephone": "+33 6 49 19 41 88"
+          "telephone": ""
         },
         {
           "nom": "Carrefour",
@@ -1160,14 +1736,14 @@
         {
           "nom": "Carrefour Market",
           "categorie": "hyper",
-          "distanceKm": 12.2,
+          "distanceKm": 13.0,
           "ville": "",
           "adresse": "",
-          "lat": 45.76573,
-          "lon": 5.01141,
-          "site": "https://www.carrefour.fr/magasin/market-meyzieu",
-          "horaires": "Mo-Sa 08:30-20:00; Su 09:00-12:30",
-          "telephone": "+33 4 78 31 53 97"
+          "lat": 45.73517,
+          "lon": 4.97356,
+          "site": "https://www.carrefour.fr/magasin/market-chassieu",
+          "horaires": "Mo-Sa 08:30-19:30; Su 09:00-12:30",
+          "telephone": "+33 4 78 90 64 04"
         },
         {
           "nom": "Carrefour Market",
@@ -1182,18 +1758,6 @@
           "telephone": "+33 4 72 02 26 40"
         },
         {
-          "nom": "Carrefour Market",
-          "categorie": "hyper",
-          "distanceKm": 13.0,
-          "ville": "",
-          "adresse": "",
-          "lat": 45.73517,
-          "lon": 4.97356,
-          "site": "https://www.carrefour.fr/magasin/market-chassieu",
-          "horaires": "Mo-Sa 08:30-19:30; Su 09:00-12:30",
-          "telephone": "+33 4 78 90 64 04"
-        },
-        {
           "nom": "Vega Store",
           "categorie": "jeux",
           "distanceKm": 13.3,
@@ -1206,18 +1770,6 @@
           "telephone": ""
         },
         {
-          "nom": "Centre Commercial E.Leclerc",
-          "categorie": "hyper",
-          "distanceKm": 13.7,
-          "ville": "",
-          "adresse": "",
-          "lat": 45.76706,
-          "lon": 4.98817,
-          "site": "https://www.e.leclerc/mag/e-leclerc-meyzieu",
-          "horaires": "Mo-Sa 08:30-20:00",
-          "telephone": ""
-        },
-        {
           "nom": "Intermarché",
           "categorie": "hyper",
           "distanceKm": 13.7,
@@ -1225,9 +1777,21 @@
           "adresse": "80 Rue Joseph Desbois",
           "lat": 45.78165,
           "lon": 5.00675,
-          "site": "https://www.intermarche.com/magasins/10461/meyzieu-69330/infos-pratiques",
-          "horaires": "Mo-Sa 08:30-19:30; Su 08:30-12:15",
-          "telephone": "+33 4 78 04 10 70"
+          "site": "",
+          "horaires": "",
+          "telephone": ""
+        },
+        {
+          "nom": "Centre Commercial E.Leclerc",
+          "categorie": "hyper",
+          "distanceKm": 13.7,
+          "ville": "",
+          "adresse": "",
+          "lat": 45.76706,
+          "lon": 4.98817,
+          "site": "",
+          "horaires": "Mo-Sa 08:30-20:00",
+          "telephone": ""
         },
         {
           "nom": "Intermarché",
@@ -1237,9 +1801,9 @@
           "adresse": "",
           "lat": 45.73842,
           "lon": 4.95866,
-          "site": "https://www.intermarche.com/magasins/10679/chassieu-69680/infos-pratiques",
-          "horaires": "Mo-Sa 08:30-20:00; Su 09:00-12:30",
-          "telephone": "+33 4 78 90 12 25"
+          "site": "",
+          "horaires": "",
+          "telephone": ""
         },
         {
           "nom": "Intermarché",
@@ -1249,8 +1813,8 @@
           "adresse": "",
           "lat": 45.58973,
           "lon": 5.241,
-          "site": "https://www.intermarche.com/magasins/03874/domarin-38300/infos-pratiques",
-          "horaires": "Mo-Sa 08:30-20:00; Su 08:30-12:30",
+          "site": "",
+          "horaires": "",
           "telephone": ""
         },
         {
@@ -1286,7 +1850,7 @@
           "lat": 45.59082,
           "lon": 5.25155,
           "site": "https://www.cultura.com/les-magasins/cultura-bourgoin-jallieu.html",
-          "horaires": "Mo-Sa 09:00-20:00",
+          "horaires": "",
           "telephone": ""
         },
         {
@@ -1297,8 +1861,8 @@
           "adresse": "",
           "lat": 45.59492,
           "lon": 5.26706,
-          "site": "https://www.e.leclerc/mag/e-leclerc-bourgoin-jallieu",
-          "horaires": "Mo-Sa 08:30-20:30; Su 09:00-12:30",
+          "site": "",
+          "horaires": "Mo-Sa 08:30-21:00; Su 09:00-12:15",
           "telephone": ""
         },
         {
@@ -1309,7 +1873,7 @@
           "adresse": "Boulevard de la Porte des Alpes",
           "lat": 45.72109,
           "lon": 4.93097,
-          "site": "https://www.cultura.com/les-magasins/cultura-saint-priest.html",
+          "site": "",
           "horaires": "Mo-Sa 09:00-20:00",
           "telephone": "+33 9 39 03 03 58"
         },
@@ -1321,9 +1885,9 @@
           "adresse": "",
           "lat": 45.77106,
           "lon": 4.95768,
-          "site": "https://www.intermarche.com/magasins/01197/decines-charpieu-69150/infos-pratiques",
-          "horaires": "Mo-Sa 08:30-20:00; Su 08:30-12:30",
-          "telephone": "+33 4 78 49 27 15"
+          "site": "",
+          "horaires": "Mo-Sa 08:30-20:00",
+          "telephone": ""
         },
         {
           "nom": "Auchan",
@@ -1333,8 +1897,8 @@
           "adresse": "",
           "lat": 45.72289,
           "lon": 4.92646,
-          "site": "https://www.auchan.fr/magasins/hypermarche/auchan-hypermarche-lyon-porte-des-alpes/s-32",
-          "horaires": "Mo-Sa 08:00-21:30; Su 08:30-12:30",
+          "site": "https://www.auchan.fr/magasins/lyon-porte-des-alpes/sl-32",
+          "horaires": "",
           "telephone": ""
         },
         {
@@ -1362,30 +1926,6 @@
           "telephone": ""
         },
         {
-          "nom": "Centre Commercial E.Leclerc",
-          "categorie": "hyper",
-          "distanceKm": 16.4,
-          "ville": "",
-          "adresse": "",
-          "lat": 45.65058,
-          "lon": 4.92878,
-          "site": "https://www.e.leclerc/mag/e-leclerc-chaponnay",
-          "horaires": "Mo-Sa 08:30-20:00",
-          "telephone": ""
-        },
-        {
-          "nom": "Centre commercial E. Leclerc",
-          "categorie": "hyper",
-          "distanceKm": 16.4,
-          "ville": "",
-          "adresse": "",
-          "lat": 45.69925,
-          "lon": 4.91952,
-          "site": "https://www.e.leclerc/mag/e-leclerc-saint-priest",
-          "horaires": "Mo-Sa 08:30-20:00",
-          "telephone": ""
-        },
-        {
           "nom": "MiniVerse",
           "categorie": "jeux",
           "distanceKm": 16.4,
@@ -1398,15 +1938,27 @@
           "telephone": ""
         },
         {
-          "nom": "E.Leclerc",
+          "nom": "Centre commercial E. Leclerc",
           "categorie": "hyper",
-          "distanceKm": 16.5,
+          "distanceKm": 16.4,
           "ville": "",
           "adresse": "",
-          "lat": 45.5886,
-          "lon": 5.27978,
-          "site": "https://www.e.leclerc/mag/e-leclerc-la-folatiere",
-          "horaires": "Mo-Sa 08:00-20:00; Su 08:30-12:30",
+          "lat": 45.69925,
+          "lon": 4.91952,
+          "site": "",
+          "horaires": "Mo-Sa 08:30-20:00",
+          "telephone": ""
+        },
+        {
+          "nom": "Centre commercial E. Leclerc",
+          "categorie": "hyper",
+          "distanceKm": 16.4,
+          "ville": "",
+          "adresse": "",
+          "lat": 45.65058,
+          "lon": 4.92878,
+          "site": "https://www.e.leclerc/mag/e-leclerc-chaponnay",
+          "horaires": "",
           "telephone": ""
         },
         {
@@ -1422,27 +1974,15 @@
           "telephone": "+33 4 72 15 47 00"
         },
         {
-          "nom": "Carrefour",
+          "nom": "E.Leclerc",
           "categorie": "hyper",
-          "distanceKm": 16.6,
+          "distanceKm": 16.5,
           "ville": "",
           "adresse": "",
-          "lat": 45.74693,
-          "lon": 4.9296,
-          "site": "https://www.carrefour.fr/magasin/vaulx-en-velin",
-          "horaires": "Mo-Sa 08:30-21:00; Su 08:30-12:30",
-          "telephone": ""
-        },
-        {
-          "nom": "La Maison d'Eliott",
-          "categorie": "jouets",
-          "distanceKm": 16.6,
-          "ville": "",
-          "adresse": "",
-          "lat": 45.58553,
-          "lon": 5.2777,
-          "site": "https://www.la-maison-eliott.fr/",
-          "horaires": "Tu-Sa 10:00-12:30,14:00-18:30",
+          "lat": 45.5886,
+          "lon": 5.27978,
+          "site": "",
+          "horaires": "Mo-Sa 08:00-20:00; Su 08:30-12:30",
           "telephone": ""
         },
         {
@@ -1455,6 +1995,30 @@
           "lon": 5.27731,
           "site": "",
           "horaires": "Tu-Fr 12:00-19:00; Sa-Su 10:00-19:00",
+          "telephone": ""
+        },
+        {
+          "nom": "Carrefour",
+          "categorie": "hyper",
+          "distanceKm": 16.6,
+          "ville": "",
+          "adresse": "",
+          "lat": 45.74693,
+          "lon": 4.9296,
+          "site": "https://www.lesseptchemins.com/boutique/carrefour/",
+          "horaires": "Tu-Sa 8:00-19:00; Mo 8:30-16:00",
+          "telephone": ""
+        },
+        {
+          "nom": "La Maison d'Eliott",
+          "categorie": "jouets",
+          "distanceKm": 16.6,
+          "ville": "",
+          "adresse": "",
+          "lat": 45.58553,
+          "lon": 5.2777,
+          "site": "https://www.la-maison-eliott.fr/",
+          "horaires": "Tu-Sa 10:00-12:30,14:00-18:30",
           "telephone": ""
         },
         {
@@ -1494,18 +2058,6 @@
           "telephone": "+33 4 72 14 98 70"
         },
         {
-          "nom": "Carrefour Market",
-          "categorie": "hyper",
-          "distanceKm": 17.9,
-          "ville": "",
-          "adresse": "",
-          "lat": 45.58303,
-          "lon": 5.2965,
-          "site": "https://www.carrefour.fr/magasin/market-bourgoin-jallieu-rivet",
-          "horaires": "Mo-Sa 08:30-20:00; Su 09:00-12:30",
-          "telephone": ""
-        },
-        {
           "nom": "Carrefour",
           "categorie": "hyper",
           "distanceKm": 17.9,
@@ -1513,9 +2065,33 @@
           "adresse": "2",
           "lat": 45.76466,
           "lon": 4.9233,
-          "site": "https://www.carrefour.fr/magasin/market-vaulx-en-velin-carre-de-soie",
-          "horaires": "Mo-Sa 09:00-20:00; Su 09:00-12:30",
+          "site": "",
+          "horaires": "Mo-Fr 08:30-20:00",
           "telephone": ""
+        },
+        {
+          "nom": "Carrefour Market",
+          "categorie": "hyper",
+          "distanceKm": 17.9,
+          "ville": "",
+          "adresse": "",
+          "lat": 45.58303,
+          "lon": 5.2965,
+          "site": "https://www.supeco.fr/",
+          "horaires": "Mo-Sa 08:30-19:30; Su 09:30-12:30",
+          "telephone": ""
+        },
+        {
+          "nom": "E.Leclerc",
+          "categorie": "hyper",
+          "distanceKm": 18.0,
+          "ville": "",
+          "adresse": "",
+          "lat": 45.82629,
+          "lon": 4.99553,
+          "site": "http://www.e-leclerc.com/beynost",
+          "horaires": "Mo-Fr 08:30-20:30",
+          "telephone": "+33 4 72 01 32 01"
         },
         {
           "nom": "Leclerc Culture",
@@ -1530,30 +2106,6 @@
           "telephone": ""
         },
         {
-          "nom": "Super U",
-          "categorie": "hyper",
-          "distanceKm": 18.0,
-          "ville": "",
-          "adresse": "",
-          "lat": 45.8511,
-          "lon": 5.07662,
-          "site": "",
-          "horaires": "",
-          "telephone": ""
-        },
-        {
-          "nom": "E.Leclerc",
-          "categorie": "hyper",
-          "distanceKm": 18.0,
-          "ville": "",
-          "adresse": "",
-          "lat": 45.82629,
-          "lon": 4.99553,
-          "site": "https://www.e.leclerc/mag/e-leclerc-beynost",
-          "horaires": "Mo-Sa 08:30-20:30; Su 08:30-12:30",
-          "telephone": "+33 4 72 01 32 01"
-        },
-        {
           "nom": "Intermarché Super",
           "categorie": "hyper",
           "distanceKm": 18.1,
@@ -1561,8 +2113,8 @@
           "adresse": "",
           "lat": 45.84656,
           "lon": 5.04722,
-          "site": "",
-          "horaires": "",
+          "site": "https://www.intermarche.com/magasins/10453/la-boisse-01120/infos-pratiques",
+          "horaires": "Mo-Sa 08:30-19:30; Su 09:00-12:15",
           "telephone": ""
         },
         {
@@ -1634,7 +2186,7 @@
           "lat": 45.82908,
           "lon": 4.9693,
           "site": "https://www.carrefour.fr/magasin/market-miribel",
-          "horaires": "Mo-Sa 08:30-20:00; Su 08:30-12:30",
+          "horaires": "Mo-Sa 08:30-19:30; Su 09:00-12:30",
           "telephone": "+33 4 78 55 14 27"
         },
         {
@@ -1686,28 +2238,16 @@
           "telephone": "+33 4 72 56 81 13"
         },
         {
-          "nom": "Bébé Frog",
-          "categorie": "jouets",
+          "nom": "Archi Chouette",
+          "categorie": "jeux",
           "distanceKm": 20.8,
           "ville": "",
-          "adresse": "113 Avenue des Frères Lumière",
+          "adresse": "",
           "lat": 45.7439,
           "lon": 4.87164,
-          "site": "https://bebe-frog.com",
+          "site": "",
           "horaires": "",
-          "telephone": "+33 9 53 24 45 99"
-        },
-        {
-          "nom": "Carrefour",
-          "categorie": "hyper",
-          "distanceKm": 20.9,
-          "ville": "",
-          "adresse": "",
-          "lat": 45.76959,
-          "lon": 4.88376,
-          "site": "https://www.carrefour.fr/magasin/villeurbanne",
-          "horaires": "Mo-Sa 08:30-21:00; Su 08:30-12:30",
-          "telephone": "+33 4 72 65 87 79"
+          "telephone": ""
         },
         {
           "nom": "Intermarché Super",
@@ -1720,6 +2260,18 @@
           "site": "https://www.intermarche.com/magasins/11805/lyon-69008/infos-pratiques",
           "horaires": "Mo-Sa 08:00-21:00; Su 08:30-12:45",
           "telephone": "+33 4 72 78 02 00"
+        },
+        {
+          "nom": "Carrefour",
+          "categorie": "hyper",
+          "distanceKm": 20.9,
+          "ville": "",
+          "adresse": "",
+          "lat": 45.76959,
+          "lon": 4.88376,
+          "site": "https://www.carrefour.fr/magasin/villeurbanne",
+          "horaires": "Mo-Sa 08:30-21:00; Su 08:30-12:30",
+          "telephone": "+33 4 72 65 87 79"
         },
         {
           "nom": "Super U",
@@ -1782,16 +2334,16 @@
           "telephone": ""
         },
         {
-          "nom": "Intermarché",
+          "nom": "Carrefour Market",
           "categorie": "hyper",
           "distanceKm": 21.5,
           "ville": "",
           "adresse": "",
-          "lat": 45.76434,
-          "lon": 4.87231,
-          "site": "https://www.intermarche.com/magasins/06711/villeurbanne-69100/infos-pratiques",
-          "horaires": "Mo-Sa 08:30-21:00; Su 09:00-13:00",
-          "telephone": ""
+          "lat": 45.70829,
+          "lon": 4.85447,
+          "site": "https://www.carrefour.fr/magasin/market-saint-fons",
+          "horaires": "Mo-Sa 08:30-19:30; Su 09:00-12:30",
+          "telephone": "+33 4 72 89 10 59"
         },
         {
           "nom": "Kame Geek",
@@ -1806,16 +2358,16 @@
           "telephone": ""
         },
         {
-          "nom": "Carrefour Market",
+          "nom": "Intermarché",
           "categorie": "hyper",
           "distanceKm": 21.5,
           "ville": "",
           "adresse": "",
-          "lat": 45.70829,
-          "lon": 4.85447,
-          "site": "https://www.carrefour.fr/magasin/market-saint-fons",
-          "horaires": "Mo-Sa 08:30-19:30; Su 09:00-12:30",
-          "telephone": "+33 4 72 89 10 59"
+          "lat": 45.76434,
+          "lon": 4.87231,
+          "site": "https://www.intermarche.com/magasins/06711/villeurbanne-69100/infos-pratiques",
+          "horaires": "Mo-Sa 08:30-21:00; Su 09:00-13:00",
+          "telephone": ""
         },
         {
           "nom": "Intermarché",
@@ -1854,18 +2406,6 @@
           "telephone": "+337 69 24 01 69"
         },
         {
-          "nom": "Fnac",
-          "categorie": "culture",
-          "distanceKm": 22.1,
-          "ville": "",
-          "adresse": "",
-          "lat": 45.76026,
-          "lon": 4.86114,
-          "site": "",
-          "horaires": "Mo-Th,Sa 07:00-20:00; Fr 07:00-21:00; Su,PH 10:00-20:00",
-          "telephone": ""
-        },
-        {
           "nom": "Intermarché",
           "categorie": "hyper",
           "distanceKm": 22.1,
@@ -1876,6 +2416,18 @@
           "site": "https://www.intermarche.com/magasins/07583/villeurbanne-69100/infos-pratiques",
           "horaires": "Mo-Sa 08:30-20:30; Su 08:30-13:00",
           "telephone": "+33 4 72 44 22 63"
+        },
+        {
+          "nom": "Fnac",
+          "categorie": "culture",
+          "distanceKm": 22.1,
+          "ville": "",
+          "adresse": "",
+          "lat": 45.76026,
+          "lon": 4.86114,
+          "site": "",
+          "horaires": "Mo-Th,Sa 07:00-20:00; Fr 07:00-21:00; Su,PH 10:00-20:00",
+          "telephone": ""
         },
         {
           "nom": "Auchan Supermarché",
@@ -1926,18 +2478,6 @@
           "telephone": "+33 9 86 36 43 45"
         },
         {
-          "nom": "Micromania",
-          "categorie": "culture",
-          "distanceKm": 22.5,
-          "ville": "",
-          "adresse": "",
-          "lat": 45.76173,
-          "lon": 4.85648,
-          "site": "https://www.micromania.fr/magasin?storeid=LY",
-          "horaires": "Mo-Sa 09:30-20:00",
-          "telephone": "+33 4 78 60 78 82"
-        },
-        {
           "nom": "Carrefour",
           "categorie": "hyper",
           "distanceKm": 22.5,
@@ -1948,6 +2488,18 @@
           "site": "https://www.carrefour.fr/magasin/lyon-part-dieu",
           "horaires": "Mo-Fr 08:30-21:30; Sa 08:30-21:00",
           "telephone": ""
+        },
+        {
+          "nom": "Micromania",
+          "categorie": "culture",
+          "distanceKm": 22.5,
+          "ville": "",
+          "adresse": "",
+          "lat": 45.76173,
+          "lon": 4.85648,
+          "site": "https://www.micromania.fr/magasin?storeid=LY",
+          "horaires": "Mo-Sa 09:30-20:00",
+          "telephone": "+33 4 78 60 78 82"
         },
         {
           "nom": "Fnac",
@@ -2022,18 +2574,6 @@
           "telephone": "+33 4 37 65 40 07"
         },
         {
-          "nom": "Carrefour Market",
-          "categorie": "hyper",
-          "distanceKm": 23.1,
-          "ville": "",
-          "adresse": "",
-          "lat": 45.81863,
-          "lon": 4.89208,
-          "site": "https://www.carrefour.fr/magasin/market-rillieux-la-pape-village",
-          "horaires": "Mo-Sa 08:30-20:00; Su 09:00-12:30",
-          "telephone": "+33 4 78 88 71 88"
-        },
-        {
           "nom": "Trollune",
           "categorie": "jeux",
           "distanceKm": 23.1,
@@ -2046,6 +2586,18 @@
           "telephone": "+33 4 78 69 85 56"
         },
         {
+          "nom": "Carrefour Market",
+          "categorie": "hyper",
+          "distanceKm": 23.1,
+          "ville": "",
+          "adresse": "",
+          "lat": 45.81863,
+          "lon": 4.89208,
+          "site": "https://www.carrefour.fr/magasin/market-rillieux-la-pape-village",
+          "horaires": "Mo-Sa 08:30-20:00; Su 09:00-12:30",
+          "telephone": "+33 4 78 88 71 88"
+        },
+        {
           "nom": "Auchan Supermarché",
           "categorie": "hyper",
           "distanceKm": 23.2,
@@ -2056,6 +2608,18 @@
           "site": "https://www.auchan.fr/magasins/supermarche/auchan-supermarche-city-lyon-universite/s-1380",
           "horaires": "Mo-Su 08:30-21:00",
           "telephone": "+33 4 37 28 15 66"
+        },
+        {
+          "nom": "Intermarché",
+          "categorie": "hyper",
+          "distanceKm": 23.2,
+          "ville": "",
+          "adresse": "",
+          "lat": 45.77015,
+          "lon": 4.85179,
+          "site": "https://www.intermarche.com/magasins/09805/lyon-69006/infos-pratiques",
+          "horaires": "Mo-Sa 08:30-20:00; Su 09:00-12:30",
+          "telephone": ""
         },
         {
           "nom": "Super U",
@@ -2080,18 +2644,6 @@
           "site": "https://masteryeti.fr/",
           "horaires": "Mo-Sa 10:00-19:30",
           "telephone": "+33 4 78 93 38 80"
-        },
-        {
-          "nom": "Intermarché",
-          "categorie": "hyper",
-          "distanceKm": 23.2,
-          "ville": "",
-          "adresse": "",
-          "lat": 45.77015,
-          "lon": 4.85179,
-          "site": "https://www.intermarche.com/magasins/09805/lyon-69006/infos-pratiques",
-          "horaires": "Mo-Sa 08:30-20:00; Su 09:00-12:30",
-          "telephone": ""
         },
         {
           "nom": "Auchan Supermarché",
@@ -2126,7 +2678,7 @@
           "lat": 45.90041,
           "lon": 5.19005,
           "site": "https://www.carrefour.fr/magasin/market-meximieux",
-          "horaires": "Mo-Sa 08:30-20:00; Su 09:00-12:30",
+          "horaires": "Mo-Sa 08:30-20:00; Su 08:30-12:30",
           "telephone": "+33 4 74 61 06 82"
         },
         {
@@ -2154,18 +2706,6 @@
           "telephone": ""
         },
         {
-          "nom": "1000 Aventures",
-          "categorie": "jeux",
-          "distanceKm": 23.7,
-          "ville": "",
-          "adresse": "",
-          "lat": 45.76899,
-          "lon": 4.84462,
-          "site": "",
-          "horaires": "Tu-Fr 10:00-19:00; Sa 10:00-13:00,14:00-19:00",
-          "telephone": "+33 4 78 93 48 67"
-        },
-        {
           "nom": "Bonhomme de Bois",
           "categorie": "jouets",
           "distanceKm": 23.7,
@@ -2176,6 +2716,18 @@
           "site": "https://www.bonhommedebois.com/bonhomme-de-bois-lyon-6eme",
           "horaires": "Mo 11:00-19:00; Tu-Sa 10:00-19:00",
           "telephone": "+33 4 37 48 88 30"
+        },
+        {
+          "nom": "1000 Aventures",
+          "categorie": "jeux",
+          "distanceKm": 23.7,
+          "ville": "",
+          "adresse": "",
+          "lat": 45.76899,
+          "lon": 4.84462,
+          "site": "",
+          "horaires": "Tu-Fr 10:00-19:00; Sa 10:00-13:00,14:00-19:00",
+          "telephone": "+33 4 78 93 48 67"
         },
         {
           "nom": "GG Concept",
@@ -2250,18 +2802,6 @@
           "telephone": "+33472101285"
         },
         {
-          "nom": "Alliance Philatélie",
-          "categorie": "jeux",
-          "distanceKm": 24.1,
-          "ville": "",
-          "adresse": "",
-          "lat": 45.75226,
-          "lon": 4.83115,
-          "site": "https://www.alliancephilatelie.com",
-          "horaires": "Tu-Fr 09:00-12:30, 13:30-18:00; Sa 10:00-12:30, 13:30-18:00",
-          "telephone": "+33478422222"
-        },
-        {
           "nom": "Agnoletto & fils",
           "categorie": "jeux",
           "distanceKm": 24.1,
@@ -2274,16 +2814,16 @@
           "telephone": "+33 4 78 92 84 36"
         },
         {
-          "nom": "Ainay Philatélie",
+          "nom": "Alliance Philatélie",
           "categorie": "jeux",
           "distanceKm": 24.1,
           "ville": "",
           "adresse": "",
-          "lat": 45.75237,
-          "lon": 4.83121,
-          "site": "https://www.ainay-philatelie.fr/",
-          "horaires": "Mo 14:00-18:00; Tu-Fr 09:30-12:00, 14:00-18:30; Sa 09:30-12:00, 14:00-17:00",
-          "telephone": "+33487382433"
+          "lat": 45.75226,
+          "lon": 4.83115,
+          "site": "https://www.alliancephilatelie.com",
+          "horaires": "Tu-Fr 09:00-12:30, 13:30-18:00; Sa 10:00-12:30, 13:30-18:00",
+          "telephone": "+33478422222"
         },
         {
           "nom": "Lugdunumis",
@@ -2310,52 +2850,28 @@
           "telephone": "+33478381827"
         },
         {
-          "nom": "Bourse aux Timbres",
+          "nom": "Ainay Philatélie",
           "categorie": "jeux",
+          "distanceKm": 24.1,
+          "ville": "",
+          "adresse": "",
+          "lat": 45.75237,
+          "lon": 4.83121,
+          "site": "https://www.ainay-philatelie.fr/",
+          "horaires": "Mo 14:00-18:00; Tu-Fr 09:30-12:00, 14:00-18:30; Sa 09:30-12:00, 14:00-17:00",
+          "telephone": "+33487382433"
+        },
+        {
+          "nom": "Micromania",
+          "categorie": "culture",
           "distanceKm": 24.2,
           "ville": "",
           "adresse": "",
-          "lat": 45.7522,
-          "lon": 4.82962,
-          "site": "",
-          "horaires": "Tu-Sa 09:30-12:00,14:00-18:30; Mo off",
-          "telephone": "+33 4 78 37 47 47"
-        },
-        {
-          "nom": "Jeux Descartes",
-          "categorie": "jouets",
-          "distanceKm": 24.2,
-          "ville": "",
-          "adresse": "13 Rue des Remparts d'Ainay",
-          "lat": 45.7532,
-          "lon": 4.82958,
-          "site": "https://m.facebook.com/JeuxDescartesLyon/",
-          "horaires": "Mo 14:00-19:00; Tu 10:30-12:30, 13:30-19:00; We-Sa 10:30-19:00",
-          "telephone": "+33 4 78 37 75 94"
-        },
-        {
-          "nom": "Mangarake",
-          "categorie": "jeux",
-          "distanceKm": 24.2,
-          "ville": "",
-          "adresse": "",
-          "lat": 45.75436,
-          "lon": 4.83012,
-          "site": "",
-          "horaires": "Mo-Sa 10:00-19:30; Su 11:00-19:00",
-          "telephone": ""
-        },
-        {
-          "nom": "Fuji Store - Lyon",
-          "categorie": "jouets",
-          "distanceKm": 24.2,
-          "ville": "Lyon",
-          "adresse": "17 Rue Mulet",
-          "lat": 45.76586,
-          "lon": 4.8364,
-          "site": "https://fuji-store.fr",
-          "horaires": "Mo,Tu,We,Th,Fr,Sa 10:00-20:00",
-          "telephone": "+33 4 72 07 08 37"
+          "lat": 45.75604,
+          "lon": 4.83118,
+          "site": "https://www.micromania.fr/magasin?storeid=LL",
+          "horaires": "Mo-Sa 10:00-19:00",
+          "telephone": "+33472410710"
         },
         {
           "nom": "Le beau monde du jouet",
@@ -2370,6 +2886,18 @@
           "telephone": ""
         },
         {
+          "nom": "Bourse aux Timbres",
+          "categorie": "jeux",
+          "distanceKm": 24.2,
+          "ville": "",
+          "adresse": "",
+          "lat": 45.7522,
+          "lon": 4.82962,
+          "site": "",
+          "horaires": "Tu-Sa 09:30-12:00,14:00-18:30; Mo off",
+          "telephone": "+33 4 78 37 47 47"
+        },
+        {
           "nom": "Micromania",
           "categorie": "culture",
           "distanceKm": 24.2,
@@ -2382,6 +2910,18 @@
           "telephone": "+33 4 78 37 16 22"
         },
         {
+          "nom": "Mangarake",
+          "categorie": "jeux",
+          "distanceKm": 24.2,
+          "ville": "",
+          "adresse": "",
+          "lat": 45.75436,
+          "lon": 4.83012,
+          "site": "",
+          "horaires": "Mo-Sa 10:00-19:30; Su 11:00-19:00",
+          "telephone": ""
+        },
+        {
           "nom": "L'Arbre aux Lutins",
           "categorie": "jouets",
           "distanceKm": 24.2,
@@ -2392,6 +2932,30 @@
           "site": "https://arbreauxlutins.com/",
           "horaires": "Tu, Fr 10:00-14:00, 15:00-19:00; We 10:00-14:30, 15:30-19:00; Th 10:00-14:00, 15:00-18:00; Sa 10:15-14:00, 15:00-18:30",
           "telephone": "+33437576463"
+        },
+        {
+          "nom": "Fuji Store - Lyon",
+          "categorie": "jouets",
+          "distanceKm": 24.2,
+          "ville": "Lyon",
+          "adresse": "17 Rue Mulet",
+          "lat": 45.76586,
+          "lon": 4.8364,
+          "site": "https://fuji-store.fr",
+          "horaires": "Mo,Tu,We,Th,Fr,Sa 10:00-20:00",
+          "telephone": "+33 4 72 07 08 37"
+        },
+        {
+          "nom": "Jeux Descartes",
+          "categorie": "jouets",
+          "distanceKm": 24.2,
+          "ville": "",
+          "adresse": "13 Rue des Remparts d'Ainay",
+          "lat": 45.7532,
+          "lon": 4.82958,
+          "site": "https://m.facebook.com/JeuxDescartesLyon/",
+          "horaires": "Mo 14:00-19:00; Tu 10:30-12:30, 13:30-19:00; We-Sa 10:30-19:00",
+          "telephone": "+33 4 78 37 75 94"
         },
         {
           "nom": "Le Coin des Barons",
@@ -2418,18 +2982,6 @@
           "telephone": ""
         },
         {
-          "nom": "Micromania",
-          "categorie": "culture",
-          "distanceKm": 24.2,
-          "ville": "",
-          "adresse": "",
-          "lat": 45.75604,
-          "lon": 4.83118,
-          "site": "https://www.micromania.fr/magasin?storeid=LL",
-          "horaires": "Mo-Sa 10:00-19:00",
-          "telephone": "+33472410710"
-        },
-        {
           "nom": "Archi Chouette",
           "categorie": "jeux",
           "distanceKm": 24.3,
@@ -2452,18 +3004,6 @@
           "site": "",
           "horaires": "Tu-Fr 11:00-19:00; Sa 10:00-19:00; Mo 14:00-19:00",
           "telephone": "+33 4 27 44 50 41"
-        },
-        {
-          "nom": "Auchan",
-          "categorie": "hyper",
-          "distanceKm": 24.4,
-          "ville": "",
-          "adresse": "",
-          "lat": 45.80343,
-          "lon": 4.85733,
-          "site": "https://www.auchan.fr/magasins/hypermarche/auchan-hypermarche-caluire/s-41",
-          "horaires": "Mo-Sa 08:30-21:00; Su 08:30-12:30",
-          "telephone": ""
         },
         {
           "nom": "Modelisme jet",
@@ -2502,6 +3042,18 @@
           "telephone": "+33984282386"
         },
         {
+          "nom": "Auchan",
+          "categorie": "hyper",
+          "distanceKm": 24.4,
+          "ville": "",
+          "adresse": "",
+          "lat": 45.80343,
+          "lon": 4.85733,
+          "site": "https://www.auchan.fr/magasins/hypermarche/auchan-hypermarche-caluire/s-41",
+          "horaires": "Mo-Sa 08:30-21:00; Su 08:30-12:30",
+          "telephone": ""
+        },
+        {
           "nom": "Micromania",
           "categorie": "culture",
           "distanceKm": 24.4,
@@ -2512,6 +3064,18 @@
           "site": "https://www.micromania.fr/magasin?storeid=CW",
           "horaires": "Mo-Sa 09:30-20:00",
           "telephone": "+33 4 72 27 03 05"
+        },
+        {
+          "nom": "Numismatique",
+          "categorie": "jeux",
+          "distanceKm": 24.5,
+          "ville": "",
+          "adresse": "",
+          "lat": 45.75474,
+          "lon": 4.82661,
+          "site": "https://www.numismeo.com/",
+          "horaires": "Mo 14:00-18:15; Tu-Fr 09:00-12:00,14:00-18:15; Sa 09:00-12:00,14:00-16:30",
+          "telephone": "+33 4 78 37 63 20"
         },
         {
           "nom": "Intermarché Super Caluire-et-Cuire",
@@ -2538,16 +3102,16 @@
           "telephone": "+33 4 58 28 14 88"
         },
         {
-          "nom": "Numismatique",
+          "nom": "Le Monde de Mély",
           "categorie": "jeux",
-          "distanceKm": 24.5,
+          "distanceKm": 24.6,
           "ville": "",
           "adresse": "",
-          "lat": 45.75474,
-          "lon": 4.82661,
-          "site": "https://www.numismeo.com/",
-          "horaires": "Mo 14:00-18:15; Tu-Fr 09:00-12:00,14:00-18:15; Sa 09:00-12:00,14:00-16:30",
-          "telephone": "+33 4 78 37 63 20"
+          "lat": 45.82407,
+          "lon": 4.87397,
+          "site": "https://le-monde-de-mely.fr/",
+          "horaires": "",
+          "telephone": ""
         },
         {
           "nom": "Auchan Supermarché",
@@ -2562,16 +3126,16 @@
           "telephone": "+33 4 37 85 15 00"
         },
         {
-          "nom": "Le Monde de Mély",
+          "nom": "Bondy",
           "categorie": "jeux",
-          "distanceKm": 24.6,
+          "distanceKm": 24.7,
           "ville": "",
           "adresse": "",
-          "lat": 45.82407,
-          "lon": 4.87397,
-          "site": "https://le-monde-de-mely.fr/",
-          "horaires": "",
-          "telephone": ""
+          "lat": 45.7651,
+          "lon": 4.82895,
+          "site": "",
+          "horaires": "Sa-Su 14:00-19:00",
+          "telephone": "+33 4 72 87 02 86"
         },
         {
           "nom": "Les Jouets des Anges",
@@ -2586,16 +3150,16 @@
           "telephone": ""
         },
         {
-          "nom": "Bondy",
-          "categorie": "jeux",
-          "distanceKm": 24.7,
-          "ville": "",
+          "nom": "Carrefour Market",
+          "categorie": "hyper",
+          "distanceKm": 24.8,
+          "ville": "Pont-Évêque",
           "adresse": "",
-          "lat": 45.7651,
-          "lon": 4.82895,
-          "site": "",
-          "horaires": "Sa-Su 14:00-19:00",
-          "telephone": "+33 4 72 87 02 86"
+          "lat": 45.52774,
+          "lon": 4.91681,
+          "site": "https://www.carrefour.fr/magasin/market-pont-eveque",
+          "horaires": "Mo-Sa 08:30-20:00; Su 08:30-12:30",
+          "telephone": "+33 4 74 85 98 43"
         },
         {
           "nom": "Carrefour",
@@ -2610,30 +3174,6 @@
           "telephone": "+33 4 72 13 81 79"
         },
         {
-          "nom": "Carrefour Market",
-          "categorie": "hyper",
-          "distanceKm": 24.8,
-          "ville": "Pont-Évêque",
-          "adresse": "",
-          "lat": 45.52774,
-          "lon": 4.91681,
-          "site": "https://www.carrefour.fr/magasin/market-pont-eveque",
-          "horaires": "Mo-Sa 08:30-20:00; Su 08:30-12:30",
-          "telephone": "+33 4 74 85 98 43"
-        },
-        {
-          "nom": "King Jouet",
-          "categorie": "jouets",
-          "distanceKm": 24.8,
-          "ville": "",
-          "adresse": "",
-          "lat": 45.68264,
-          "lon": 5.44885,
-          "site": "",
-          "horaires": "",
-          "telephone": ""
-        },
-        {
           "nom": "King Jouet",
           "categorie": "jouets",
           "distanceKm": 24.8,
@@ -2646,16 +3186,16 @@
           "telephone": ""
         },
         {
-          "nom": "Carrefour Market",
-          "categorie": "hyper",
-          "distanceKm": 24.9,
+          "nom": "King Jouet",
+          "categorie": "jouets",
+          "distanceKm": 24.8,
           "ville": "",
           "adresse": "",
-          "lat": 45.8108,
-          "lon": 5.40434,
-          "site": "https://www.carrefour.fr/magasin/market-montalieu-vercieu",
-          "horaires": "Mo-Sa 08:30-19:30; Su 09:00-12:30",
-          "telephone": "+33 4 74 88 50 55"
+          "lat": 45.68264,
+          "lon": 5.44885,
+          "site": "",
+          "horaires": "",
+          "telephone": ""
         },
         {
           "nom": "Intermarché",
@@ -2682,16 +3222,16 @@
           "telephone": ""
         },
         {
-          "nom": "Intermarché",
+          "nom": "Carrefour Market",
           "categorie": "hyper",
-          "distanceKm": 25.0,
+          "distanceKm": 24.9,
           "ville": "",
           "adresse": "",
-          "lat": 45.91433,
-          "lon": 5.19159,
-          "site": "",
-          "horaires": "",
-          "telephone": ""
+          "lat": 45.8108,
+          "lon": 5.40434,
+          "site": "https://www.carrefour.fr/magasin/market-montalieu-vercieu",
+          "horaires": "Mo-Sa 08:30-19:15; Su 09:00-12:30",
+          "telephone": "+33 4 74 88 50 55"
         },
         {
           "nom": "Moulin Roty Lyon",
@@ -2704,6 +3244,18 @@
           "site": "https://www.moulinroty.com/fr/partners/moulin-roty-lyon/",
           "horaires": "Mo 14:00-19:00; Tu,We,Th,Fr,Sa 10:00-19:00; Su 10:00-13:00,14:00-19:00",
           "telephone": "+33750944591;+33478396070"
+        },
+        {
+          "nom": "Intermarché",
+          "categorie": "hyper",
+          "distanceKm": 25.0,
+          "ville": "",
+          "adresse": "",
+          "lat": 45.91433,
+          "lon": 5.19159,
+          "site": "https://www.intermarche.com/magasins/10184/meximieux-01800/infos-pratiques",
+          "horaires": "Mo-Sa 08:30-20:00; Su 08:30-12:30",
+          "telephone": ""
         },
         {
           "nom": "Geek & Toys",
@@ -2742,16 +3294,16 @@
           "telephone": "+33 4 72 30 29 20"
         },
         {
-          "nom": "Ma Cabane Dans Les Étoiles",
-          "categorie": "jouets",
+          "nom": "Oullins Collections",
+          "categorie": "jeux",
           "distanceKm": 25.5,
-          "ville": "",
-          "adresse": "",
-          "lat": 45.77253,
-          "lon": 4.82091,
-          "site": "https://macabanelyon.sumup.link/",
-          "horaires": "Mo-Fr 10:00-12:00,13:00-18:00; We off; Sa 09:00-12:00",
-          "telephone": "+33 6 10 74 86 00"
+          "ville": "Oullins",
+          "adresse": "Boulevard Émile Zola",
+          "lat": 45.71952,
+          "lon": 4.80323,
+          "site": "https://www.oullinscollection.fr/",
+          "horaires": "Tu-Fr 10:00-12:00,14:30-18:00; Sa 09:00-12:00",
+          "telephone": "+33 4 72 39 06 88"
         },
         {
           "nom": "Intermarché Super Vienne",
@@ -2766,16 +3318,16 @@
           "telephone": "+33 4 74 57 74 44"
         },
         {
-          "nom": "Oullins Collections",
-          "categorie": "jeux",
+          "nom": "Ma Cabane Dans Les Étoiles",
+          "categorie": "jouets",
           "distanceKm": 25.5,
-          "ville": "Oullins",
-          "adresse": "Boulevard Émile Zola",
-          "lat": 45.71952,
-          "lon": 4.80323,
-          "site": "https://www.oullinscollection.fr/",
-          "horaires": "Tu-Fr 10:00-12:00,14:30-18:00; Sa 09:00-12:00",
-          "telephone": "+33 4 72 39 06 88"
+          "ville": "",
+          "adresse": "",
+          "lat": 45.77253,
+          "lon": 4.82091,
+          "site": "https://macabanelyon.sumup.link/",
+          "horaires": "Mo-Fr 10:00-12:00,13:00-18:00; We off; Sa 09:00-12:00",
+          "telephone": "+33 6 10 74 86 00"
         },
         {
           "nom": "Meepland",
@@ -2790,16 +3342,16 @@
           "telephone": "+33 9 81 47 73 06"
         },
         {
-          "nom": "Auchan",
+          "nom": "Intermarché",
           "categorie": "hyper",
           "distanceKm": 26.3,
           "ville": "",
           "adresse": "",
-          "lat": 45.68128,
-          "lon": 4.79218,
-          "site": "https://www.auchan.fr/magasins/hypermarche/auchan-hypermarche-st-genis-laval/s-18",
-          "horaires": "Mo-Fr 08:30-21:30; Sa 08:00-21:30; Su 08:30-12:30",
-          "telephone": "+33 4 78 86 86 36"
+          "lat": 45.72078,
+          "lon": 4.79414,
+          "site": "https://www.intermarche.com/magasins/10753/oullins-69600/infos-pratiques",
+          "horaires": "Mo-Sa 08:30-19:45; Su 08:45-12:30",
+          "telephone": "+33 4 78 51 35 74"
         },
         {
           "nom": "Auchan Supermarché",
@@ -2814,16 +3366,28 @@
           "telephone": "+33 4 72 38 83 04"
         },
         {
-          "nom": "Intermarché",
+          "nom": "Auchan",
           "categorie": "hyper",
           "distanceKm": 26.3,
           "ville": "",
           "adresse": "",
-          "lat": 45.72078,
-          "lon": 4.79414,
-          "site": "https://www.intermarche.com/magasins/10753/oullins-69600/infos-pratiques",
-          "horaires": "Mo-Sa 08:30-19:45; Su 08:45-12:30",
-          "telephone": "+33 4 78 51 35 74"
+          "lat": 45.68128,
+          "lon": 4.79218,
+          "site": "https://www.auchan.fr/magasins/hypermarche/auchan-hypermarche-st-genis-laval/s-18",
+          "horaires": "Mo-Fr 08:30-21:30; Sa 08:00-21:30; Su 08:30-12:30",
+          "telephone": "+33 4 78 86 86 36"
+        },
+        {
+          "nom": "Centre Commercial E.Leclerc",
+          "categorie": "hyper",
+          "distanceKm": 26.4,
+          "ville": "",
+          "adresse": "",
+          "lat": 45.76206,
+          "lon": 4.80364,
+          "site": "https://www.e.leclerc/mag/e-leclerc-lyon-9eme",
+          "horaires": "Mo-Sa 08:30-20:30; Su 08:30-12:30",
+          "telephone": "+33 4 78 25 01 54"
         },
         {
           "nom": "Intermarché",
@@ -2850,18 +3414,6 @@
           "telephone": "+33 4 74 31 56 83"
         },
         {
-          "nom": "Centre Commercial E.Leclerc",
-          "categorie": "hyper",
-          "distanceKm": 26.4,
-          "ville": "",
-          "adresse": "",
-          "lat": 45.76206,
-          "lon": 4.80364,
-          "site": "https://www.e.leclerc/mag/e-leclerc-lyon-9eme",
-          "horaires": "Mo-Sa 08:30-20:30; Su 08:30-12:30",
-          "telephone": "+33 4 78 25 01 54"
-        },
-        {
           "nom": "Auchan Supermarché",
           "categorie": "hyper",
           "distanceKm": 26.7,
@@ -2869,21 +3421,9 @@
           "adresse": "",
           "lat": 45.66709,
           "lon": 5.47171,
-          "site": "https://www.auchan.fr/magasins/supermarche/auchan-supermarche-vezeronce-curtin/s-247",
-          "horaires": "Mo-Sa 08:00-20:00; Su 08:30-12:30",
+          "site": "",
+          "horaires": "",
           "telephone": ""
-        },
-        {
-          "nom": "Intermarché Super",
-          "categorie": "hyper",
-          "distanceKm": 26.9,
-          "ville": "",
-          "adresse": "76",
-          "lat": 45.7841,
-          "lon": 4.80898,
-          "site": "https://www.intermarche.com/magasins/11799/Lyon-69009/infos-pratiques",
-          "horaires": "Mo-Sa 08:30-21:00; Su 09:00-13:00",
-          "telephone": "+33 4 72 85 60 20"
         },
         {
           "nom": "La Guilde des Figurinistes",
@@ -2910,6 +3450,18 @@
           "telephone": ""
         },
         {
+          "nom": "Intermarché Super",
+          "categorie": "hyper",
+          "distanceKm": 26.9,
+          "ville": "",
+          "adresse": "76",
+          "lat": 45.7841,
+          "lon": 4.80898,
+          "site": "https://www.intermarche.com/magasins/11799/Lyon-69009/infos-pratiques",
+          "horaires": "Mo-Sa 08:30-21:00; Su 09:00-13:00",
+          "telephone": "+33 4 72 85 60 20"
+        },
+        {
           "nom": "Auchan Supermarché",
           "categorie": "hyper",
           "distanceKm": 27.0,
@@ -2920,18 +3472,6 @@
           "site": "https://www.auchan.fr/magasins/supermarche/auchan-supermarche-lyon-champvert/s-1173",
           "horaires": "Mo-Sa 08:30-20:30; Su 08:30-12:30,13:00-20:30",
           "telephone": "+33 4 72 38 87 03"
-        },
-        {
-          "nom": "Intermarché Super",
-          "categorie": "hyper",
-          "distanceKm": 27.1,
-          "ville": "Briord",
-          "adresse": "Rue des Verchères",
-          "lat": 45.78758,
-          "lon": 5.45298,
-          "site": "https://www.intermarche.com/magasins/06877/briord-01470/infos-pratiques",
-          "horaires": "Mo-Sa 08:30-19:30; Su 09:00-12:30",
-          "telephone": "+33 4 74 40 48 00"
         },
         {
           "nom": "La Règle du Jeu",
@@ -2946,16 +3486,16 @@
           "telephone": "+33 9 67 21 52 44"
         },
         {
-          "nom": "Intermarché",
+          "nom": "Intermarché Super",
           "categorie": "hyper",
-          "distanceKm": 27.2,
-          "ville": "",
-          "adresse": "",
-          "lat": 45.77617,
-          "lon": 4.80035,
-          "site": "https://www.intermarche.com/magasins/07477/lyon-69009/infos-pratiques",
-          "horaires": "Mo-Sa 08:30-21:00; Su 09:00-13:00",
-          "telephone": "+33 4 37 50 21 30"
+          "distanceKm": 27.1,
+          "ville": "Briord",
+          "adresse": "Rue des Verchères",
+          "lat": 45.78758,
+          "lon": 5.45298,
+          "site": "",
+          "horaires": "Mo-Sa 08:30-19:30",
+          "telephone": "+33 4 74 40 48 00"
         },
         {
           "nom": "Intermarché",
@@ -2966,8 +3506,20 @@
           "lat": 45.56634,
           "lon": 5.42916,
           "site": "https://www.intermarche.com/magasins/10103/saint-jean-de-soudain-38110/infos-pratiques",
-          "horaires": "Mo-Sa 08:30-19:30; Su 08:30-12:30",
+          "horaires": "Mo-Sa 08:30-19:30; Su 09:00-12:30",
           "telephone": "+33 4 74 83 26 90"
+        },
+        {
+          "nom": "Intermarché",
+          "categorie": "hyper",
+          "distanceKm": 27.2,
+          "ville": "",
+          "adresse": "",
+          "lat": 45.77617,
+          "lon": 4.80035,
+          "site": "https://www.intermarche.com/magasins/07477/lyon-69009/infos-pratiques",
+          "horaires": "Mo-Sa 08:30-21:00; Su 09:00-13:00",
+          "telephone": "+33 4 37 50 21 30"
         },
         {
           "nom": "Poisson d'Avril",
@@ -3014,8 +3566,20 @@
           "lat": 45.67298,
           "lon": 5.48442,
           "site": "https://www.magasins-u.com/magasin/superu-morestel.m68524",
-          "horaires": "Mo-Sa 08:30-20:00; Su 08:30-12:30",
+          "horaires": "",
           "telephone": ""
+        },
+        {
+          "nom": "Auchan Supermarché",
+          "categorie": "hyper",
+          "distanceKm": 28.0,
+          "ville": "",
+          "adresse": "35 Avenue Général Brosset",
+          "lat": 45.75784,
+          "lon": 4.78084,
+          "site": "https://www.auchan.fr/magasins/supermarche/auchan-supermarche-tassin-la-demi-lune/s-1172",
+          "horaires": "Mo-Sa 08:30-20:30; Su 08:30-12:30,13:00-20:30",
+          "telephone": "+33478252688"
         },
         {
           "nom": "King Jouet",
@@ -3042,16 +3606,16 @@
           "telephone": "+33472163979"
         },
         {
-          "nom": "Auchan Supermarché",
+          "nom": "Intermarché Hyper",
           "categorie": "hyper",
-          "distanceKm": 28.0,
+          "distanceKm": 28.2,
           "ville": "",
-          "adresse": "35 Avenue Général Brosset",
-          "lat": 45.75784,
-          "lon": 4.78084,
-          "site": "https://www.auchan.fr/magasins/supermarche/auchan-supermarche-tassin-la-demi-lune/s-1172",
-          "horaires": "Mo-Sa 08:30-20:30; Su 08:30-12:30,13:00-20:30",
-          "telephone": "+33478252688"
+          "adresse": "",
+          "lat": 45.57565,
+          "lon": 4.80907,
+          "site": "https://www.intermarche.com/magasins/10688/chasse-sur-rhone-38670/infos-pratiques",
+          "horaires": "Mo-Sa 08:30-20:00",
+          "telephone": "+33 4 72 49 33 00"
         },
         {
           "nom": "Intermarché - Rochetaillée",
@@ -3064,18 +3628,6 @@
           "site": "https://www.intermarche.com/magasins/10503/rochetaillee-sur-saone-69270/infos-pratiques",
           "horaires": "Mo-Sa 08:30-19:30; Su 09:00-12:30",
           "telephone": "+33 4 72 42 95 00"
-        },
-        {
-          "nom": "Intermarché Hyper",
-          "categorie": "hyper",
-          "distanceKm": 28.2,
-          "ville": "",
-          "adresse": "",
-          "lat": 45.57565,
-          "lon": 4.80907,
-          "site": "https://www.intermarche.com/magasins/10688/chasse-sur-rhone-38670/infos-pratiques",
-          "horaires": "Mo-Sa 08:30-20:00",
-          "telephone": "+33 4 72 49 33 00"
         },
         {
           "nom": "Intermarché",
@@ -3169,8 +3721,8 @@
           "adresse": "",
           "lat": 45.93236,
           "lon": 4.95855,
-          "site": "",
-          "horaires": "Mo-Sa 08:30-20:00; Su 09:00-12:30",
+          "site": "https://www.intermarche.com/magasins/08104/saint-andre-de-corcy-01390/infos-pratiques",
+          "horaires": "Mo-Sa 08:30-19:30; Su 09:00-12:30",
           "telephone": ""
         },
         {
@@ -3385,6 +3937,18 @@
           "adresse": "",
           "lat": 45.97162,
           "lon": 5.33785,
+          "site": "https://www.intermarche.com/magasins/10498/amberieu-en-bugey-01500/infos-pratiques",
+          "horaires": "Mo-Sa 08:30-20:00; Su 09:00-12:30",
+          "telephone": ""
+        },
+        {
+          "nom": "Au pays des marionnettes",
+          "categorie": "jouets",
+          "distanceKm": 34.9,
+          "ville": "",
+          "adresse": "",
+          "lat": 45.39343,
+          "lon": 5.25892,
           "site": "",
           "horaires": "",
           "telephone": ""
@@ -3414,18 +3978,6 @@
           "telephone": "+33 4 74 36 79 94"
         },
         {
-          "nom": "Au pays des marionnettes",
-          "categorie": "jouets",
-          "distanceKm": 34.9,
-          "ville": "",
-          "adresse": "",
-          "lat": 45.39343,
-          "lon": 5.25892,
-          "site": "",
-          "horaires": "",
-          "telephone": ""
-        },
-        {
           "nom": "Casino",
           "categorie": "hyper",
           "distanceKm": 35.1,
@@ -3445,7 +3997,7 @@
           "adresse": "",
           "lat": 45.62871,
           "lon": 5.57686,
-          "site": "https://www.intermarche.com/magasins/08961/les-avenieres-veyrins-thuellin-38630/infos-pratiques",
+          "site": "",
           "horaires": "Mo-Sa 08:30-19:30; Su 09:00-12:30",
           "telephone": ""
         },
@@ -3486,18 +4038,6 @@
           "telephone": "+33 4 78 81 08 10"
         },
         {
-          "nom": "Super U",
-          "categorie": "hyper",
-          "distanceKm": 36.6,
-          "ville": "",
-          "adresse": "",
-          "lat": 45.37313,
-          "lon": 5.0259,
-          "site": "https://www.magasins-u.com/magasin/superu-reveltourdan",
-          "horaires": "Mo-Sa 08:30-19:30; Su 09:00-12:00",
-          "telephone": ""
-        },
-        {
           "nom": "La Guilde des Monts",
           "categorie": "jeux",
           "distanceKm": 36.6,
@@ -3508,6 +4048,18 @@
           "site": "",
           "horaires": "",
           "telephone": "+33641257094"
+        },
+        {
+          "nom": "Super U",
+          "categorie": "hyper",
+          "distanceKm": 36.6,
+          "ville": "",
+          "adresse": "",
+          "lat": 45.37313,
+          "lon": 5.0259,
+          "site": "https://www.magasins-u.com/magasin/superu-reveltourdan",
+          "horaires": "Mo-Sa 08:30-19:30; Su 09:00-12:00",
+          "telephone": ""
         },
         {
           "nom": "Carrefour Market",
@@ -3541,21 +4093,9 @@
           "adresse": "",
           "lat": 45.5917,
           "lon": 5.60861,
-          "site": "https://www.intermarche.com/magasins/50355/aoste-38490/infos-pratiques",
-          "horaires": "Mo-Sa 08:30-19:30; Su 08:30-12:15",
+          "site": "",
+          "horaires": "",
           "telephone": ""
-        },
-        {
-          "nom": "Carrefour Market",
-          "categorie": "hyper",
-          "distanceKm": 39.1,
-          "ville": "",
-          "adresse": "",
-          "lat": 45.45788,
-          "lon": 4.75725,
-          "site": "https://www.carrefour.fr/magasin/market-condrieu",
-          "horaires": "Mo-Sa 08:30-20:00; Su 08:30-12:30",
-          "telephone": "+33474568988"
         },
         {
           "nom": "Carrefour Market",
@@ -3568,6 +4108,18 @@
           "site": "https://www.carrefour.fr/magasin/market-les-abrets-en-dauphine",
           "horaires": "Mo-Sa 08:30-20:00; Su 08:45-12:30",
           "telephone": "+33 4 76 32 18 77"
+        },
+        {
+          "nom": "Carrefour Market",
+          "categorie": "hyper",
+          "distanceKm": 39.1,
+          "ville": "",
+          "adresse": "",
+          "lat": 45.45788,
+          "lon": 4.75725,
+          "site": "https://www.carrefour.fr/magasin/market-condrieu",
+          "horaires": "Mo-Sa 08:30-20:00; Su 08:30-12:30",
+          "telephone": "+33474568988"
         },
         {
           "nom": "Intermarché",
@@ -3650,7 +4202,7 @@
           "lat": 46.04072,
           "lon": 5.34068,
           "site": "https://www.magasins-u.com/magasin/superu-pontdain.m66051",
-          "horaires": "",
+          "horaires": "Mo-Sa 08:30-19:30; Su 09:00-12:00",
           "telephone": ""
         },
         {
@@ -3666,18 +4218,6 @@
           "telephone": ""
         },
         {
-          "nom": "Centre commercial E. Leclerc",
-          "categorie": "hyper",
-          "distanceKm": 42.2,
-          "ville": "",
-          "adresse": "",
-          "lat": 45.42929,
-          "lon": 4.74157,
-          "site": "https://www.e.leclerc/mag/e-leclerc-chavanay",
-          "horaires": "Mo-Sa 08:30-20:00; Su 08:45-12:30",
-          "telephone": ""
-        },
-        {
           "nom": "Super U",
           "categorie": "hyper",
           "distanceKm": 42.2,
@@ -3688,6 +4228,18 @@
           "site": "https://www.magasins-u.com/magasin/superu-colombe",
           "horaires": "Mo-Sa 08:30-20:00; Su 08:30-12:30",
           "telephone": "+33 4 76 65 18 05"
+        },
+        {
+          "nom": "Centre commercial E. Leclerc",
+          "categorie": "hyper",
+          "distanceKm": 42.2,
+          "ville": "",
+          "adresse": "",
+          "lat": 45.42929,
+          "lon": 4.74157,
+          "site": "https://www.e.leclerc/mag/e-leclerc-chavanay",
+          "horaires": "Mo-Sa 08:30-20:00; Su 08:45-12:30",
+          "telephone": ""
         },
         {
           "nom": "Intermarché",
@@ -3702,18 +4254,6 @@
           "telephone": ""
         },
         {
-          "nom": "Super U",
-          "categorie": "hyper",
-          "distanceKm": 42.9,
-          "ville": "",
-          "adresse": "",
-          "lat": 45.82474,
-          "lon": 4.60945,
-          "site": "https://www.magasins-u.com/magasin/superu-larbresle",
-          "horaires": "Mo-Th,Sa 08:30-20:00; Fr 08:30-20:30; Su 08:30-12:30",
-          "telephone": "+33 4 74 01 29 37"
-        },
-        {
           "nom": "Intermarché",
           "categorie": "hyper",
           "distanceKm": 42.9,
@@ -3724,6 +4264,18 @@
           "site": "https://www.intermarche.com/magasins/10687/rive-de-gier-42800/infos-pratiques",
           "horaires": "Mo-Sa 08:30-19:30; Su 09:00-12:30",
           "telephone": ""
+        },
+        {
+          "nom": "Super U",
+          "categorie": "hyper",
+          "distanceKm": 42.9,
+          "ville": "",
+          "adresse": "",
+          "lat": 45.82474,
+          "lon": 4.60945,
+          "site": "https://www.magasins-u.com/magasin/superu-larbresle",
+          "horaires": "Mo-Th,Sa 08:30-20:00; Fr 08:30-20:30; Su 08:30-12:30",
+          "telephone": "+33 4 74 01 29 37"
         },
         {
           "nom": "Carrefour Market",
@@ -3757,7 +4309,7 @@
           "adresse": "122 Rue Lieutenant André Argenton",
           "lat": 45.75695,
           "lon": 5.68322,
-          "site": "https://www.auchan.fr/magasins/supermarche/auchan-supermarche-belley/s-4296",
+          "site": "https://www.auchan.fr/magasins/supermarche/supermarche-belley/s-4296",
           "horaires": "Mo-Sa 08:30-19:30; Su 08:30-11:45",
           "telephone": "+33 4 79 81 28 30"
         },
@@ -3786,18 +4338,6 @@
           "telephone": "+33 4 76 91 76 20"
         },
         {
-          "nom": "Intermarché",
-          "categorie": "hyper",
-          "distanceKm": 44.1,
-          "ville": "Villefranche-sur-Saône",
-          "adresse": "477 Rue Jules Ferry",
-          "lat": 45.97995,
-          "lon": 4.73556,
-          "site": "https://www.intermarche.com/magasins/10405/villefranche-sur-saone-69400/infos-pratiques",
-          "horaires": "Mo-Sa 08:30-20:00; Su 09:00-12:30",
-          "telephone": "+33 4 74 68 21 63"
-        },
-        {
           "nom": "Géant de la Braderie",
           "categorie": "hyper",
           "distanceKm": 44.1,
@@ -3810,6 +4350,18 @@
           "telephone": ""
         },
         {
+          "nom": "Intermarché",
+          "categorie": "hyper",
+          "distanceKm": 44.1,
+          "ville": "Villefranche-sur-Saône",
+          "adresse": "477 Rue Jules Ferry",
+          "lat": 45.97995,
+          "lon": 4.73556,
+          "site": "https://www.intermarche.com/magasins/10405/villefranche-sur-saone-69400/infos-pratiques",
+          "horaires": "Mo-Sa 08:30-20:00; Su 09:00-12:30",
+          "telephone": "+33 4 74 68 21 63"
+        },
+        {
           "nom": "Intermarché Super",
           "categorie": "hyper",
           "distanceKm": 44.4,
@@ -3817,9 +4369,9 @@
           "adresse": "",
           "lat": 45.77719,
           "lon": 5.68988,
-          "site": "https://www.intermarche.com/magasins/10113/chazey-bons-01300/infos-pratiques",
-          "horaires": "Mo-Sa 08:30-19:15",
-          "telephone": "+33 4 79 81 56 99"
+          "site": "",
+          "horaires": "",
+          "telephone": ""
         },
         {
           "nom": "La Grande Récré",
@@ -3846,18 +4398,6 @@
           "telephone": "+33 4 74 09 95 78"
         },
         {
-          "nom": "Carrefour Market",
-          "categorie": "hyper",
-          "distanceKm": 44.6,
-          "ville": "",
-          "adresse": "",
-          "lat": 45.5266,
-          "lon": 4.60945,
-          "site": "https://www.carrefour.fr/magasin/market-rive-de-gier",
-          "horaires": "Mo-Sa 08:30-19:30; Su 09:00-12:30",
-          "telephone": "+33 4 77 83 72 43"
-        },
-        {
           "nom": "King Jouet",
           "categorie": "jouets",
           "distanceKm": 44.6,
@@ -3870,6 +4410,18 @@
           "telephone": "+33 4 74 09 42 53"
         },
         {
+          "nom": "Carrefour Market",
+          "categorie": "hyper",
+          "distanceKm": 44.6,
+          "ville": "",
+          "adresse": "",
+          "lat": 45.5266,
+          "lon": 4.60945,
+          "site": "https://www.carrefour.fr/magasin/market-rive-de-gier",
+          "horaires": "Mo-Sa 08:30-19:30; Su 09:00-12:30",
+          "telephone": "+33 4 77 83 72 43"
+        },
+        {
           "nom": "Carrefour",
           "categorie": "hyper",
           "distanceKm": 45.1,
@@ -3878,7 +4430,7 @@
           "lat": 45.75964,
           "lon": 5.703,
           "site": "https://www.carrefour.fr/magasin/belley",
-          "horaires": "Mo-Sa 08:30-20:30; Su 08:30-12:30",
+          "horaires": "Mo-Sa 08:30-20:00; Su 08:30-12:30",
           "telephone": "+33 4 79 81 30 95"
         },
         {
@@ -3999,7 +4551,7 @@
           "lon": 5.49461,
           "site": "https://www.carrefour.fr/magasin/market-rives-sur-fure",
           "horaires": "Mo-Sa 08:30-20:00; Su 08:30-12:30",
-          "telephone": ""
+          "telephone": "+33 4 76 91 01 85"
         },
         {
           "nom": "Super U",
@@ -4093,9 +4645,9 @@
           "adresse": "",
           "lat": 46.11583,
           "lon": 4.96545,
-          "site": "",
+          "site": "https://www.intermarche.com/magasins/10242/chatillon-sur-chalaronne-01400/infos-pratiques",
           "horaires": "Mo-Su 08:30-20:00",
-          "telephone": ""
+          "telephone": "+33 4 74 55 02 41"
         },
         {
           "nom": "Carrefour",
@@ -4154,7 +4706,7 @@
           "lat": 45.70442,
           "lon": 5.76801,
           "site": "https://www.carrefour.fr/magasin/market-yenne",
-          "horaires": "Mo-Sa 08:30-19:30; Su 08:30-12:30",
+          "horaires": "Mo-Sa 08:30-19:30; Su 09:00-12:30 (July and August)",
           "telephone": "+33 4 79 36 75 61"
         },
         {
