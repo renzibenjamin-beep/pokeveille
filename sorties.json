@@ -483,11 +483,26 @@
       "ajouteLe": "2026-12-03T08:06:02",
       "auto": true,
       "date": "2027-01-30"
+    },
+    {
+      "id": "collection-premium-mega-lucario-z-ex-trois-boites",
+      "nom": "Collection Premium Méga-Lucario Z-ex, trois boîtes empilables et un duopack Dragon",
+      "type": "Produit",
+      "prix": "",
+      "statut": "estime",
+      "surveiller": true,
+      "recherche": "premium lucario",
+      "motif": "^(?=.*\\bpremium)(?=.*\\blucario)(?=.*\\btrois)",
+      "source": "https://lebooster.fr/guides/calendrier-sorties-pokemon",
+      "note": "PokéGuardian et PokéCardex , le 17 décembre 2026 ; ni date ni nom français annoncés, le nom donné ici est notre traduction",
+      "ajouteLe": "2026-12-24T12:56:38",
+      "auto": true,
+      "date": "2027-03-06"
     }
   ],
-  "maj": "2026-12-03T08:06:02",
+  "maj": "2026-12-24T12:56:38",
   "majAuto": {
-    "date": "2026-12-03T08:06:02",
+    "date": "2026-12-24T12:56:38",
     "sources": [
       "Pokekalos",
       "Le Booster"
