@@ -488,7 +488,6 @@
       "id": "collection-premium-mega-lucario-z-ex-trois-boites",
       "nom": "Collection Premium Méga-Lucario Z-ex, trois boîtes empilables et un duopack Dragon",
       "type": "Produit",
-      "prix": "",
       "statut": "estime",
       "surveiller": true,
       "recherche": "premium lucario",
@@ -497,12 +496,28 @@
       "note": "PokéGuardian et PokéCardex , le 17 décembre 2026 ; ni date ni nom français annoncés, le nom donné ici est notre traduction",
       "ajouteLe": "2026-12-24T12:56:38",
       "auto": true,
+      "prix": "22,99 €",
       "date": "2027-03-06"
+    },
+    {
+      "id": "extension-speciale-anglaise-sans-nom",
+      "nom": "Extension spéciale anglaise, sans nom",
+      "type": "Produit",
+      "prix": "",
+      "statut": "estime",
+      "surveiller": true,
+      "recherche": "extension speciale",
+      "motif": "^(?=.*\\bextension)(?=.*\\bspeciale)(?=.*\\banglaise)",
+      "source": "https://lebooster.fr/guides/calendrier-sorties-pokemon",
+      "note": "PokeBeach le 29 décembre 2026, seule source, qui présente ses informations comme provisoires : des boosters vendus seulement dans des coffrets, des cartes tirées de MEGA x MEGA Parade, et la dernière extension de la séri...",
+      "ajouteLe": "2026-12-31T13:43:29",
+      "auto": true,
+      "date": "2027-04-03"
     }
   ],
-  "maj": "2026-12-24T12:56:38",
+  "maj": "2026-12-31T13:43:29",
   "majAuto": {
-    "date": "2026-12-24T12:56:38",
+    "date": "2026-12-31T13:43:29",
     "sources": [
       "Pokekalos",
       "Le Booster"
